@@ -2,9 +2,5 @@ run_id,job,run,started,run_label,kind,video_min,render_s,render_fps,machine_min,
 2026-12-18-dhanushkodi-1964 R1,2026-12-18-dhanushkodi-1964,R1,2026-12-18 19:41,First full run (Dhanushkodi v1),Full run,11.6,622,33.6,41.9,Uploaded private; sync drift + screech found in review
 2026-12-18-dhanushkodi-1964 R2,2026-12-18-dhanushkodi-1964,R2,2026-12-19 08:17,Re-voice after sync fix,Full run,11.6,615,34.0,22.5,First minute stale; YouTube upload cap hit
 2026-12-18-dhanushkodi-1964 R3,2026-12-18-dhanushkodi-1964,R3,2026-12-19 10:53,"Re-render, stale pieces wiped",Re-render,11.6,473,44.1,11.6,In sync; held for review
-2026-12-18-dhanushkodi-1964 R4,2026-12-18-dhanushkodi-1964,R4,2026-12-19 11:22,Re-render with bridge animation,Re-render,11.6,292,71.5,8.5,Approved; waiting on YouTube upload cap
+2026-12-18-dhanushkodi-1964 R4,2026-12-18-dhanushkodi-1964,R4,2026-12-19 11:22,Re-render with bridge animation,Re-render,11.6,292,71.5,10.0,Approved; waiting on YouTube upload cap
 2026-12-19-neethineri-voice R1,2026-12-19-neethineri-voice,R1,2026-12-19 13:44,Female voice test (Neethineri),Full run,3.4,,,12.6,Alignment 7 min (model reload); audio check crashed on line 1 (fixed)
-2026-12-19-zz-speedtest R1,2026-12-19-zz-speedtest,R1,2026-12-19 14:58,Speed test 1: audio check beside render,Full run,11.6,663,31.6,14.8,Both slowed ~2x on the Air; audio check moved after the render
-2026-12-19-zz-speedtest R2,2026-12-19-zz-speedtest,R2,2026-12-19 15:18,"Speed test 2: clean run, new order",Full run,11.6,464,45.1,18.8,Align on GPU 39 s; render 7.7 min (Mac warm); finish 10 min (slow listening)
-2026-12-19-zz-speedtest R3,2026-12-19-zz-speedtest,R3,2026-12-19 15:38,"Speed test 3: re-render, nothing changed",Re-render,11.6,41,,5.8,Video 41 s (0 frames drawn); faster listening
-2026-12-19-zz-speedtest R4,2026-12-19-zz-speedtest,R4,2026-12-19 15:46,Speed test 4: final settings,Re-render,11.6,40,,5.0,"Video 40 s; Shorts+check 2.3 min; audio check 4.4 min, 1 flag instead of 13"
