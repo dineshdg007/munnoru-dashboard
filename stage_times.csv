@@ -1,0 +1,47 @@
+run_id,job,run,started,run_label,stage,seconds,minutes
+2026-12-18-dhanushkodi-1964 R1,2026-12-18-dhanushkodi-1964,R1,2026-12-18 19:41,First full run (Dhanushkodi v1),Voice (Gemini),104,1.73
+2026-12-18-dhanushkodi-1964 R1,2026-12-18-dhanushkodi-1964,R1,2026-12-18 19:41,First full run (Dhanushkodi v1),Word alignment,1042,17.37
+2026-12-18-dhanushkodi-1964 R1,2026-12-18-dhanushkodi-1964,R1,2026-12-18 19:41,First full run (Dhanushkodi v1),Audio check,391,6.52
+2026-12-18-dhanushkodi-1964 R1,2026-12-18-dhanushkodi-1964,R1,2026-12-18 19:41,First full run (Dhanushkodi v1),Music & mix,27,0.45
+2026-12-18-dhanushkodi-1964 R1,2026-12-18-dhanushkodi-1964,R1,2026-12-18 19:41,First full run (Dhanushkodi v1),Render video,622,10.37
+2026-12-18-dhanushkodi-1964 R1,2026-12-18-dhanushkodi-1964,R1,2026-12-18 19:41,First full run (Dhanushkodi v1),Cut 3 Shorts,77,1.28
+2026-12-18-dhanushkodi-1964 R1,2026-12-18-dhanushkodi-1964,R1,2026-12-18 19:41,First full run (Dhanushkodi v1),Technical check,150,2.5
+2026-12-18-dhanushkodi-1964 R1,2026-12-18-dhanushkodi-1964,R1,2026-12-18 19:41,First full run (Dhanushkodi v1),Upload video,83,1.38
+2026-12-18-dhanushkodi-1964 R1,2026-12-18-dhanushkodi-1964,R1,2026-12-18 19:41,First full run (Dhanushkodi v1),Upload Shorts,21,0.35
+2026-12-18-dhanushkodi-1964 R2,2026-12-18-dhanushkodi-1964,R2,2026-12-19 08:17,Re-voice after sync fix,Voice (Gemini),116,1.93
+2026-12-18-dhanushkodi-1964 R2,2026-12-18-dhanushkodi-1964,R2,2026-12-19 08:17,Re-voice after sync fix,Word alignment,115,1.92
+2026-12-18-dhanushkodi-1964 R2,2026-12-18-dhanushkodi-1964,R2,2026-12-19 08:17,Re-voice after sync fix,Audio check,121,2.02
+2026-12-18-dhanushkodi-1964 R2,2026-12-18-dhanushkodi-1964,R2,2026-12-19 08:17,Re-voice after sync fix,Music & mix,28,0.47
+2026-12-18-dhanushkodi-1964 R2,2026-12-18-dhanushkodi-1964,R2,2026-12-19 08:17,Re-voice after sync fix,Render video,615,10.25
+2026-12-18-dhanushkodi-1964 R2,2026-12-18-dhanushkodi-1964,R2,2026-12-19 08:17,Re-voice after sync fix,Cut 3 Shorts,96,1.6
+2026-12-18-dhanushkodi-1964 R2,2026-12-18-dhanushkodi-1964,R2,2026-12-19 08:17,Re-voice after sync fix,Technical check,177,2.95
+2026-12-18-dhanushkodi-1964 R2,2026-12-18-dhanushkodi-1964,R2,2026-12-19 08:17,Re-voice after sync fix,Upload video,80,1.33
+2026-12-18-dhanushkodi-1964 R3,2026-12-18-dhanushkodi-1964,R3,2026-12-19 10:53,"Re-render, stale pieces wiped",Render video,473,7.88
+2026-12-18-dhanushkodi-1964 R3,2026-12-18-dhanushkodi-1964,R3,2026-12-19 10:53,"Re-render, stale pieces wiped",Cut 3 Shorts,68,1.13
+2026-12-18-dhanushkodi-1964 R3,2026-12-18-dhanushkodi-1964,R3,2026-12-19 10:53,"Re-render, stale pieces wiped",Technical check,153,2.55
+2026-12-18-dhanushkodi-1964 R4,2026-12-18-dhanushkodi-1964,R4,2026-12-19 11:22,Re-render with bridge animation,Render video,292,4.87
+2026-12-18-dhanushkodi-1964 R4,2026-12-18-dhanushkodi-1964,R4,2026-12-19 11:22,Re-render with bridge animation,Cut 3 Shorts,67,1.12
+2026-12-18-dhanushkodi-1964 R4,2026-12-18-dhanushkodi-1964,R4,2026-12-19 11:22,Re-render with bridge animation,Technical check,153,2.55
+2026-12-19-neethineri-voice R1,2026-12-19-neethineri-voice,R1,2026-12-19 13:44,Female voice test (Neethineri),Voice (Gemini),39,0.65
+2026-12-19-neethineri-voice R1,2026-12-19-neethineri-voice,R1,2026-12-19 13:44,Female voice test (Neethineri),Word alignment,427,7.12
+2026-12-19-neethineri-voice R1,2026-12-19-neethineri-voice,R1,2026-12-19 13:44,Female voice test (Neethineri),Audio check,291,4.85
+2026-12-19-zz-speedtest R1,2026-12-19-zz-speedtest,R1,2026-12-19 14:58,Speed test 1: audio check beside render,Word alignment,41,0.68
+2026-12-19-zz-speedtest R1,2026-12-19-zz-speedtest,R1,2026-12-19 14:58,Speed test 1: audio check beside render,Music & mix,34,0.57
+2026-12-19-zz-speedtest R1,2026-12-19-zz-speedtest,R1,2026-12-19 14:58,Speed test 1: audio check beside render,Audio check,616,10.27
+2026-12-19-zz-speedtest R1,2026-12-19-zz-speedtest,R1,2026-12-19 14:58,Speed test 1: audio check beside render,Render video,663,11.05
+2026-12-19-zz-speedtest R1,2026-12-19-zz-speedtest,R1,2026-12-19 14:58,Speed test 1: audio check beside render,Cut 3 Shorts,86,1.43
+2026-12-19-zz-speedtest R1,2026-12-19-zz-speedtest,R1,2026-12-19 14:58,Speed test 1: audio check beside render,Technical check,150,2.5
+2026-12-19-zz-speedtest R2,2026-12-19-zz-speedtest,R2,2026-12-19 15:18,"Speed test 2: clean run, new order",Word alignment,39,0.65
+2026-12-19-zz-speedtest R2,2026-12-19-zz-speedtest,R2,2026-12-19 15:18,"Speed test 2: clean run, new order",Music & mix,12,0.2
+2026-12-19-zz-speedtest R2,2026-12-19-zz-speedtest,R2,2026-12-19 15:18,"Speed test 2: clean run, new order",Render video,464,7.73
+2026-12-19-zz-speedtest R2,2026-12-19-zz-speedtest,R2,2026-12-19 15:18,"Speed test 2: clean run, new order",Cut 3 Shorts,93,1.55
+2026-12-19-zz-speedtest R2,2026-12-19-zz-speedtest,R2,2026-12-19 15:18,"Speed test 2: clean run, new order",Technical check,151,2.52
+2026-12-19-zz-speedtest R2,2026-12-19-zz-speedtest,R2,2026-12-19 15:18,"Speed test 2: clean run, new order",Audio check,614,10.23
+2026-12-19-zz-speedtest R3,2026-12-19-zz-speedtest,R3,2026-12-19 15:38,"Speed test 3: re-render, nothing changed",Render video,41,0.68
+2026-12-19-zz-speedtest R3,2026-12-19-zz-speedtest,R3,2026-12-19 15:38,"Speed test 3: re-render, nothing changed",Cut 3 Shorts,93,1.55
+2026-12-19-zz-speedtest R3,2026-12-19-zz-speedtest,R3,2026-12-19 15:38,"Speed test 3: re-render, nothing changed",Technical check,155,2.58
+2026-12-19-zz-speedtest R3,2026-12-19-zz-speedtest,R3,2026-12-19 15:38,"Speed test 3: re-render, nothing changed",Audio check,306,5.1
+2026-12-19-zz-speedtest R4,2026-12-19-zz-speedtest,R4,2026-12-19 15:46,Speed test 4: final settings,Render video,40,0.67
+2026-12-19-zz-speedtest R4,2026-12-19-zz-speedtest,R4,2026-12-19 15:46,Speed test 4: final settings,Cut 3 Shorts,113,1.88
+2026-12-19-zz-speedtest R4,2026-12-19-zz-speedtest,R4,2026-12-19 15:46,Speed test 4: final settings,Technical check,137,2.28
+2026-12-19-zz-speedtest R4,2026-12-19-zz-speedtest,R4,2026-12-19 15:46,Speed test 4: final settings,Audio check,262,4.37

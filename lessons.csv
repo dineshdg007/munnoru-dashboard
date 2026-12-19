@@ -1,0 +1,31 @@
+date,area,issue,impact,root_cause,fix,status
+2026-12-18,YouTube,"Shorts uploaded to the personal channel, not the brand channel","3 wrong uploads, then deleted",Sign-in picked the personal channel,Re-authorised on the brand channel; uploads now refuse any channel but முன்னொரு காலத்தில்,Fixed
+2026-12-18,YouTube,Link comments on Shorts failed (403),Comments missing,YouTube refuses comments on private videos,Comments are posted after each Short goes public,Fixed
+2026-12-18,Pipeline,Every code fix needed a manual service restart,"Delays, extra steps for you",Service loaded code once at start,Each job step runs in a fresh process; updates apply by themselves,Fixed
+2026-12-18,Images,Wikimedia photo downloads failed,Preview blocked,Requested a non-standard image width,"Standard 1920 px, fallback to original, polite retries",Fixed
+2026-12-18,Design,"List text tiny, thumbnail words off the edge",Two bad thumbnails,Font weight passed where width was meant,Proper max width; big words shrink to fit,Fixed
+2026-12-18,Storyboard,Blank 'next story' end card,Empty last slide,End card always added,End card only when the next story is chosen,Fixed
+2026-12-18,Voice,Voice requests failed (404),~5 min lost,Model renamed from preview to final,Config uses gemini-3.8-flash-tts,Fixed
+2026-12-18,Security,API key appeared in error logs,Key exposure on the Mac,Key sent in the web address,Key sent in a header; logs scrubbed,Fixed
+2026-12-18,Speed,Word alignment took 17 minutes,Late evening upload,Whole 2.5-minute parts fed to the model at once,30-second windows: about 2 minutes now,Fixed
+2026-12-18,Audio,Audio peaks too hot; Short 1 too quiet,Possible crackle on phones,No limiter; Shorts not normalised,"Loudness to YouTube's level plus a limiter, for video and Shorts",Fixed
+2026-12-19,Voice,Captions out of sync after each voice part start,Whole video drifted,New voice model read the style instruction aloud,"Style sent as speech metadata, never spoken",Fixed
+2026-12-19,Audio,Screech and click at each voice part,Audible glitches,Gemini's WAV header and AI-provenance label played as sound,Read the file as WAV; 12 ms fades at joins,Fixed
+2026-12-19,Audio,Wind sounded harsh and fake,Poor storm scenes,Filtered hiss pulsing every 2.3 s,"Gusting stereo wind, rain, distant thunder, irregular waves",Fixed
+2026-12-19,Design,Too little movement on screen,Static feel,Photos only slowly zoomed,"Rain, lightning, dust, birds, fog; 2-photo scenes with crossfades",Fixed
+2026-12-19,Pipeline,Service froze for over an hour,Remake stalled,Hung YouTube follow-up blocked everything,Follow-ups run separately with a 5-minute limit,Fixed
+2026-12-19,Quality check,Speech-recognition check crashed; 13 GB model,Check skipped; 15 GB disk,Old model rejects the language setting,Fallback call; switched to 1 GB Tamil model; big one deleted,Fixed
+2026-12-19,Render,First minute of the new video was last night's,Captions off 0:10–1:00,Renderer reused an old piece with the same name,Old pieces wiped when anything changes; final-video sync check; one automatic re-render,Fixed
+2026-12-19,Render,Renderer's browser vanished,Render failed once,Disk clean-up removed the cached browser,Browser re-downloads itself when missing,Fixed
+2026-12-19,YouTube,YouTube blocked uploads for the day,Publishing delayed,Too many uploads in 24 h on a new channel,"Review on the Mac first, one upload per video, automatic retry every 2 h",Open: waiting
+2026-12-19,Storyboard,Key human moment shown as a still photo,Weaker bridge scene,Storyboard didn't plan custom animation,'Visual moments' in every storyboard; new bridge-hang animation,Fixed
+2026-12-19,Speed,"Word alignment slow: 2 min, and 7 min on today's 3.4-min video",Slower runs,Ran on the CPU; today's 7 min was most likely a model reload,"Runs on the Apple GPU: 38–41 s for 11.6 min, identical timings",Fixed
+2026-12-19,Speed,Batched GPU alignment crashed in the speed test,Caught before any real video,The aligner model only handles one window at a time,One window at a time on the GPU,Fixed
+2026-12-19,Audio check,Listening crashed on today's video and switched itself off after 1 line,No listening check,"The first line starts at 0 s, so its clip started before the audio and came out empty",Clip start clamped; one bad clip now skips only that line,Fixed
+2026-12-19,Audio check,Listening was slow: about 14 s per line,Audio check took 10 min,Full precision and beam search,"Half precision and greedy decoding: about 4 s per line, 5-minute cap",Fixed
+2026-12-19,Audio check,"False alarms flagged every part, so the whole video was re-voiced",Wasted voice quota and time (5 parts re-voiced on 18 Dec),Weak alignment scores on short lines spoken correctly; words from the next line counted as errors,What was heard decides; neighbouring words are free; very short lines skipped: 13 flags down to 1,Fixed
+2026-12-19,Speed,Audio check beside the render slowed both about 2x,Render 11 min instead of 5,Fanless MacBook Air: CPU and GPU share heat and memory,"Audio check runs after the render, beside the Shorts and the check",Fixed
+2026-12-19,Speed,3 Shorts at once were slower than one after another,93 s instead of 67 s,"Blur and scaling run on the CPU, which the other checks use too",Shorts cut one after another (setting shorts.parallel),Fixed
+2026-12-19,Speed,Technical check read the whole video three times,About 2.5 min,"Separate passes, one at full 1080p","Sound and picture passes at the same time on a small 10 fps copy, video chip decoding (147 s to 60 s in the cloud test)",Fixed
+2026-12-19,Render,Every fix redrew the whole video,5–10 min per fix,One version key for the whole render,Pieces follow scenes and are redrawn only if what they show changed: an unchanged re-render takes 40 s,Fixed
+2026-12-19,Voice,Google's 'high demand' error (503) failed today's job,Job failed until restarted,No retry when the voice service is busy,Waits a minute and retries up to 3 times,Fixed

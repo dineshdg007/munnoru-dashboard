@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Munnoru Studio: production times and lessons</title>
+<script src="d3.min.js"></script>
+<style>:root{--font-anthropic-sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--font-anthropic-serif:Georgia,"Times New Roman",serif;
+--color-fg:#1f1e1d;--color-fg-muted:#6b6a68;--color-panel:#fff;--color-border-line:#e6e3dd;--color-ok:#2e7d4f;--color-warn:#b86e00;
+--cds-gap-sm:8px;--cds-gap-md:14px;--cds-gap-lg:22px;--cds-pad-lg:16px;--cds-radius:10px;--cds-font-size-title:30px;--cds-font-size-heading:17px;
+--cds-font-size-body:14px;--cds-font-size-caption:12px;--cds-font-weight-medium:600;--cds-surface-popover:#fff;--cds-border:#ddd;
+--cds-shadow-popover:0 4px 14px rgba(0,0,0,.12);--cds-text-secondary:#6b6a68;--cds-chart-grid:#e6e3dd;--bg:#f7f5f0}
+@media (prefers-color-scheme:dark){:root{--color-fg:#ecebe8;--color-fg-muted:#a6a39d;--color-panel:#23221f;--color-border-line:#3a3834;
+--cds-surface-popover:#2b2a27;--cds-border:#444;--cds-text-secondary:#a6a39d;--cds-chart-grid:#3a3834;--bg:#191816;--color-ok:#6cc596;--color-warn:#e6a44a}}
+body{margin:0;background:var(--bg)} .wrap{max-width:1200px;margin:0 auto;padding:24px 16px 48px} .foot{color:var(--color-fg-muted);font-size:12px;margin-top:24px}
+
+.mp{display:flex;flex-direction:column;gap:var(--cds-gap-lg);font-family:var(--font-anthropic-sans);color:var(--color-fg)}
+.mp h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
+.mp h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-sm)}
+.mp .lede{color:var(--color-fg-muted);margin:4px 0 0}
+.mp .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:var(--cds-gap-md)}
+.mp .card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);position:relative}
+.mp .k-label{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.mp .k-val{font-family:var(--font-anthropic-serif);font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums}
+.mp .k-sub{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.mp .chart{min-height:260px;position:relative}
+.mp .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:var(--cds-gap-sm)}
+.mp .legend span{display:inline-flex;align-items:center;gap:6px}
+.mp .legend i{width:10px;height:10px;border-radius:2px;display:inline-block}
+.mp .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:6px;padding:6px 8px;font-size:var(--cds-font-size-caption);white-space:nowrap}
+.mp .tick text{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption)}
+.mp .tick line,.mp .domain{stroke:var(--cds-chart-grid)}
+.mp .tw{overflow-x:auto}
+.mp table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-body)}
+.mp th,.mp td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.mp th{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.mp td.n{text-align:right;font-variant-numeric:tabular-nums}
+.mp .st-ok{color:var(--color-ok)} .mp .st-open{color:var(--color-warn)}
+.mp .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:var(--cds-gap-md)}
+</style><script>
+// Minimal stand-in for the Claude dashboard runtime: loads the CSVs next to this page and draws.
+(function(){
+  const files={stage_times:'stage_times.csv',runs:'runs.csv',shorts:'shorts.csv',lessons:'lessons.csv'};
+  const store={}, calcs={}, draws=[], listeners=[];
+  window.dash={
+    colors:['#2f6fd0','#d9822b','#3a9e6d','#c2455a','#8a63c7','#6b8e23','#c1a01b','#1b9fb0','#9b6b43'],
+    data(id){ if(calcs[id]){ const c=calcs[id]; if(c.inputs.some(i=>!store[i])) return {status:'loading',data:null};
+                 return {status:'ok',data:c.fn(...c.inputs.map(i=>store[i]))}; }
+              return store[id]?{status:'ok',data:store[id]}:{status:'loading',data:[]}; },
+    calc(id,o){calcs[id]=o}, loader(){}, onData(fn){listeners.push(fn)},
+    draw(name,fn){draws.push([name,fn])}
+  };
+  function render(){ for(const [n,fn] of draws) document.querySelectorAll('[data-draw="'+n+'"]').forEach(el=>{try{fn(el)}catch(e){console.error(n,e)}}); listeners.forEach(f=>f()); }
+  window.addEventListener('DOMContentLoaded',()=>{
+    Promise.all(Object.entries(files).map(([k,u])=>d3.csv(u+'?v='+Date.now()).then(r=>{store[k]=r}))).then(()=>{
+      render(); const up=document.getElementById('updated'); if(up) up.textContent=(store.runs.length?'Latest run: '+store.runs[store.runs.length-1].started:'');
+    });
+    let t; window.addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(render,200)});
+  });
+})();
+</script></head>
+<body><div class="wrap">
+<div class="mp">
+  <header id="top">
+    <h1>Munnoru Studio: production times and lessons</h1>
+    <p class="lede">The latest full run, voice to finished video, took <b data-draw="h1" data-source="headline" data-field="full_min" data-row="0">—</b> minutes of Mac time for a <b data-draw="h2" data-source="headline" data-field="full_video_min" data-row="0">—</b>-minute video. The latest render ran at <b data-draw="h3" data-source="headline" data-field="last_fps" data-row="0">—</b> frames a second. <b data-draw="fixedn" data-source="lesson_counts" data-field="fixed" data-row="0">—</b> of <b data-draw="alln" data-source="lesson_counts" data-field="total" data-row="0">—</b> problems found so far are fixed.</p>
+  </header>
+
+  <section class="kpis" id="kpis">
+    <div class="card" id="kpi-full" data-embeddable><div class="k-label">Latest full run</div><div class="k-val"><span data-draw="k1" data-source="headline" data-field="full_min" data-row="0">—</span> min</div><div class="k-sub" data-draw="k1s" data-source="headline" data-field="full_label" data-row="0">—</div></div>
+    <div class="card" id="kpi-render" data-embeddable><div class="k-label">Render speed, latest render</div><div class="k-val"><span data-draw="k2" data-source="headline" data-field="last_fps" data-row="0">—</span> fps</div><div class="k-sub">Slowest so far: <span data-draw="k2b" data-source="headline" data-field="min_fps" data-row="0">—</span> fps</div></div>
+    <div class="card" id="kpi-shorts" data-embeddable><div class="k-label">Time to cut one Short, latest run</div><div class="k-val"><span data-draw="k3" data-source="short_avg" data-field="avg_cut_s" data-row="0">—</span> s</div><div class="k-sub">average of its Shorts</div></div>
+    <div class="card" id="kpi-open" data-embeddable><div class="k-label">Problems still open</div><div class="k-val"><span data-draw="k4" data-source="lesson_counts" data-field="open" data-row="0">—</span></div><div class="k-sub">see the lessons table</div></div>
+  </section>
+
+  <section class="card" id="stages" data-embeddable>
+    <h2>Minutes per stage, each run</h2>
+    <div class="chart" data-draw="stack" data-source="stage_times" role="img" aria-label="Stacked bars of minutes spent in each production stage for each run"></div>
+    <div class="legend" data-draw="stacklegend"></div>
+  </section>
+
+  <div class="grid2">
+    <section class="card" id="fps" data-embeddable>
+      <h2>Render speed (frames per second)</h2>
+      <div class="chart" data-draw="fpschart" data-source="runs" role="img" aria-label="Bars of render speed for each run"></div>
+    </section>
+    <section class="card" id="shorts" data-embeddable>
+      <h2>Shorts: length and time to cut</h2>
+      <div class="tw"><table data-source="shorts" data-row-key="run_id,short">
+        <thead><tr><th data-field="run_id">Run</th><th data-field="short">Short</th><th data-field="length_s">Length (s)</th><th data-field="cut_s">Cut time (s)</th></tr></thead>
+        <tbody data-draw="shortrows"></tbody></table></div>
+    </section>
+  </div>
+
+  <section class="card" id="runs-table" data-embeddable>
+    <h2>Runs</h2>
+    <div class="tw"><table data-source="runs" data-row-key="run_id">
+      <thead><tr><th data-field="started">Started</th><th data-field="run_label">What</th><th data-field="video_min">Video (min)</th><th data-field="machine_min">Mac time (min)</th><th data-field="render_fps">Render fps</th><th data-field="outcome">Outcome</th></tr></thead>
+      <tbody data-draw="runrows"></tbody></table></div>
+  </section>
+
+  <section class="card" id="lessons" data-embeddable>
+    <h2>Issues and lessons learnt</h2>
+    <div class="tw"><table data-source="lessons" data-row-key="issue">
+      <thead><tr><th data-field="date">Date</th><th data-field="area">Area</th><th data-field="issue">Issue</th><th data-field="root_cause">Cause</th><th data-field="fix">Fix</th><th data-field="status">Status</th></tr></thead>
+      <tbody data-draw="lessonrows"></tbody></table></div>
+  </section>
+</div>
+<script>window.addEventListener("DOMContentLoaded",()=>{{
+dash.calc('lesson_counts', {inputs: ['lessons'], title: 'Problems fixed vs open', description: 'Counts the lessons by status.',
+  fn: (lessons) => [{total: lessons.length, fixed: lessons.filter(l => l.status === 'Fixed').length, open: lessons.filter(l => l.status !== 'Fixed').length}]});
+dash.calc('short_avg', {inputs: ['shorts'], title: 'Average Short cut time, latest run', description: 'Mean cut time of the Shorts in the most recent run that cut Shorts.',
+  fn: (shorts) => { const last = shorts.length ? shorts[shorts.length - 1].run_id : null; const r = shorts.filter(s => s.run_id === last);
+    return [{run_id: last, avg_cut_s: r.length ? Math.round(r.reduce((a, s) => a + +s.cut_s, 0) / r.length) : null}] }});
+dash.calc('headline', {inputs: ['runs'], title: 'Latest run figures', description: 'Picks the newest full run and the newest render from the runs list.',
+  fn: (runs) => { const full = runs.filter(r => r.kind === 'Full run' && r.render_s).pop(); const rend = runs.filter(r => +r.render_fps > 0);
+    const last = rend[rend.length - 1];
+    return [{full_label: full ? full.run_label : null, full_min: full ? +full.machine_min : null, full_video_min: full ? +full.video_min : null,
+      last_fps: last ? +last.render_fps : null, min_fps: rend.length ? Math.min(...rend.map(r => +r.render_fps)) : null}] }});
+
+const val = (id, where, field) => { const d = dash.data(id); if (d.status !== 'ok') return null; const [k, v] = where ? where.split('=') : [];
+  const row = where ? d.data.find(r => String(r[k]) === v) : d.data[0]; return row ? row[field] : null };
+const fill = (name, id, where, field, fmt = (x) => x) => dash.draw(name, (el) => { const x = val(id, where, field); el.textContent = x == null ? '—' : fmt(x) });
+for (const [n, f] of [['h1','full_min'],['h2','full_video_min'],['h3','last_fps'],['k1','full_min'],['k1s','full_label'],['k2','last_fps'],['k2b','min_fps']]) fill(n, 'headline', null, f);
+fill('fixedn', 'lesson_counts', null, 'fixed'); fill('alln', 'lesson_counts', null, 'total'); fill('k4', 'lesson_counts', null, 'open'); fill('k3', 'short_avg', null, 'avg_cut_s');
+window.mpShort = (r) => (r.job || '').slice(11).split('-')[0] + ' ' + r.run;
+
+window.mpStages = ['Voice (Gemini)', 'Word alignment', 'Audio check', 'Music & mix', 'Render video', 'Cut 3 Shorts', 'Technical check', 'Upload video', 'Upload Shorts'];
+dash.draw('stacklegend', (el) => { el.replaceChildren(...window.mpStages.map((s, i) => { const sp = document.createElement('span'); const b = document.createElement('i');
+  b.style.background = dash.colors[i % dash.colors.length]; sp.append(b, document.createTextNode(s)); return sp })) });
+
+dash.draw('stack', (el) => {
+  const d = dash.data('stage_times'); el.replaceChildren();
+  if (d.status === 'error') { el.textContent = 'Could not load stage times.'; return }
+  if (d.status !== 'ok') { el.textContent = '—'; return }
+  const ids = [...new Set(d.data.map(r => r.run_id))], S = window.mpStages;
+  const rows = ids.map(id => { const f = d.data.find(x => x.run_id === id); const o = {run: window.mpShort(f), label: f.run_label}; S.forEach(s => { const x = d.data.find(q => q.run_id === id && q.stage === s); o[s] = x ? +x.seconds / 60 : 0 }); return o });
+  const runs = rows.map(r => r.run);
+  const w = el.clientWidth || 600, h = 60 + runs.length * 44, m = {l: 110, r: 50, t: 10, b: 28};
+  const svg = d3.select(el).append('svg').attr('width', w).attr('height', h).attr('role', 'img').attr('aria-label', 'Minutes per stage by run');
+  const x = d3.scaleLinear().domain([0, d3.max(rows, r => d3.sum(S, s => r[s])) * 1.05]).range([m.l, w - m.r]);
+  const y = d3.scaleBand().domain(runs).range([m.t, h - m.b]).padding(.28);
+  const tip = d3.select(el).append('div').attr('class', 'tip').style('display', 'none');
+  const stack = d3.stack().keys(S)(rows);
+  svg.append('g').selectAll('g').data(stack).join('g').style('fill', (_, i) => dash.colors[i % dash.colors.length])
+    .selectAll('rect').data(L => L.map(v => ({v, key: L.key}))).join('rect')
+    .attr('x', o => x(o.v[0])).attr('y', o => y(o.v.data.run)).attr('width', o => Math.max(0, x(o.v[1]) - x(o.v[0]))).attr('height', y.bandwidth())
+    .on('mousemove', (e, o) => { const [px, py] = d3.pointer(e, el); tip.style('display', null).style('left', Math.min(px + 12, w - 200) + 'px').style('top', (py + 10) + 'px')
+      .text(`${o.v.data.label} · ${o.key}: ${(o.v[1] - o.v[0]).toFixed(1)} min`) }).on('mouseleave', () => tip.style('display', 'none'));
+  svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor(w / 110))).tickFormat(v => v + ' min'));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickSize(0)).select('.domain').remove();
+  svg.append('g').selectAll('text').data(rows).join('text').attr('x', r => x(d3.sum(S, s => r[s])) + 6).attr('y', r => y(r.run) + y.bandwidth() / 2 + 4)
+    .style('fill', 'var(--color-fg)').style('font-size', 'var(--cds-font-size-caption)').text(r => d3.sum(S, s => r[s]).toFixed(1));
+});
+
+dash.draw('fpschart', (el) => {
+  const d = dash.data('runs'); el.replaceChildren();
+  if (d.status === 'error') { el.textContent = 'Could not load runs.'; return }
+  if (d.status !== 'ok') { el.textContent = '—'; return }
+  const data = d.data.filter(r => +r.render_fps > 0).map(r => ({...r, lab: window.mpShort(r)}));
+  const w = el.clientWidth || 400, h = 240, m = {l: 36, r: 10, t: 18, b: 26};
+  const svg = d3.select(el).append('svg').attr('width', w).attr('height', h).attr('role', 'img').attr('aria-label', 'Render speed by run');
+  const x = d3.scaleBand().domain(data.map(r => r.lab)).range([m.l, w - m.r]).padding(.35);
+  const y = d3.scaleLinear().domain([0, d3.max(data, r => +r.render_fps) * 1.15]).range([h - m.b, m.t]);
+  svg.append('g').selectAll('rect').data(data).join('rect').attr('x', r => x(r.lab)).attr('width', x.bandwidth()).attr('y', r => y(+r.render_fps)).attr('height', r => y(0) - y(+r.render_fps)).style('fill', dash.colors[0]);
+  svg.append('g').selectAll('text').data(data).join('text').attr('x', r => x(r.lab) + x.bandwidth() / 2).attr('y', r => y(+r.render_fps) - 5).attr('text-anchor', 'middle')
+    .style('fill', 'var(--color-fg)').style('font-size', 'var(--cds-font-size-caption)').text(r => (+r.render_fps).toFixed(1));
+  svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).tickSize(0).tickFormat(l => x.bandwidth() < 70 ? l.slice(0, 4) + '… ' + l.split(' ').pop() : l));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4));
+});
+
+const rowsInto = (name, id, cols, key) => dash.draw(name, (tb) => {
+  const d = dash.data(id); tb.replaceChildren(); if (d.status !== 'ok') return;
+  d.data.forEach(r => { const tr = document.createElement('tr'); if (key) tr.dataset.key = key.map(k => encodeURIComponent(r[k])).join(',');
+    cols.forEach(([c, cls]) => { const td = document.createElement('td'); td.textContent = r[c] ?? ''; if (cls) td.className = typeof cls === 'function' ? cls(r) : cls; tr.append(td) }); tb.append(tr) });
+});
+rowsInto('shortrows', 'shorts', [['run_id'], ['short', 'n'], ['length_s', 'n'], ['cut_s', 'n']], ['run_id', 'short']);
+rowsInto('runrows', 'runs', [['started'], ['run_label'], ['video_min', 'n'], ['machine_min', 'n'], ['render_fps', 'n'], ['outcome']], ['run_id']);
+rowsInto('lessonrows', 'lessons', [['date'], ['area'], ['issue'], ['root_cause'], ['fix'], ['status', r => r.status === 'Fixed' ? 'st-ok' : 'st-open']], ['issue']);
+}});</script>
+
+<p class="foot"><span id="updated"></span> · Updated by the Mac after every video.</p></div></body></html>
