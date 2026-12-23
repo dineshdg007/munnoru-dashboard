@@ -27,16 +27,22 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-19-neethineri-voice R1,2026-12-19-neethineri-voice,R1,2026-12-19 13:44,Female voice test (Neethineri),Voice (Gemini),39,0.65
 2026-12-19-neethineri-voice R1,2026-12-19-neethineri-voice,R1,2026-12-19 13:44,Female voice test (Neethineri),Word alignment,427,7.12
 2026-12-19-neethineri-voice R1,2026-12-19-neethineri-voice,R1,2026-12-19 13:44,Female voice test (Neethineri),Audio check,291,4.85
-2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (thathu-panjam),Voice (Gemini),219,3.65
-2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (thathu-panjam),Word alignment,71,1.18
-2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (thathu-panjam),Music & mix,45,0.75
-2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (thathu-panjam),Render video,621,10.35
-2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (thathu-panjam),Audio check,0,0.0
-2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (thathu-panjam),Cut 3 Shorts,278,4.63
-2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (thathu-panjam),Technical check,329,5.48
-2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (thathu-panjam),Upload video,80,1.33
-2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Full run (sendanar-kali),Voice (Gemini),21,0.35
-2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Full run (sendanar-kali),Word alignment,13,0.22
-2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Full run (sendanar-kali),Audio check,31,0.52
-2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Full run (sendanar-kali),Music & mix,1,0.02
-2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Full run (sendanar-kali),Technical check,9,0.15
+2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (Thathu panjam famine),Voice (Gemini),219,3.65
+2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (Thathu panjam famine),Word alignment,71,1.18
+2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (Thathu panjam famine),Music & mix,45,0.75
+2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (Thathu panjam famine),Render video,621,10.35
+2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (Thathu panjam famine),Audio check,0,0.0
+2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (Thathu panjam famine),Cut 3 Shorts,278,4.63
+2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (Thathu panjam famine),Technical check,329,5.48
+2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (Thathu panjam famine),Upload video,80,1.33
+2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Standalone Short (Sendanar kali),Voice (Gemini),21,0.35
+2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Standalone Short (Sendanar kali),Word alignment,13,0.22
+2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Standalone Short (Sendanar kali),Audio check,31,0.52
+2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Standalone Short (Sendanar kali),Music & mix,1,0.02
+2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Standalone Short (Sendanar kali),Technical check,9,0.15
+2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Standalone Short (Sendanar kali),Upload Shorts,135,2.25
+2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Full run (margazhi-kolam),Voice (Gemini),25,0.42
+2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Full run (margazhi-kolam),Word alignment,11,0.18
+2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Full run (margazhi-kolam),Audio check,28,0.47
+2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Full run (margazhi-kolam),Music & mix,1,0.02
+2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Full run (margazhi-kolam),Technical check,11,0.18
