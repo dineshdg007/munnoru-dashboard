@@ -54,3 +54,6 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-24 22:17,Full run (mamallapuram-seven-temples),Cut 3 Shorts,77,1.28
 2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-24 22:17,Full run (mamallapuram-seven-temples),Technical check,119,1.98
 2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-24 22:17,Full run (mamallapuram-seven-temples),Audio check,242,4.03
+2026-12-24-mamallapuram-seven-temples R2,2026-12-24-mamallapuram-seven-temples,R2,2026-12-24 22:35,Re-render (mamallapuram-seven-temples),Render video,321,5.35
+2026-12-24-mamallapuram-seven-temples R2,2026-12-24-mamallapuram-seven-temples,R2,2026-12-24 22:35,Re-render (mamallapuram-seven-temples),Cut 3 Shorts,43,0.72
+2026-12-24-mamallapuram-seven-temples R2,2026-12-24-mamallapuram-seven-temples,R2,2026-12-24 22:35,Re-render (mamallapuram-seven-temples),Technical check,131,2.18
