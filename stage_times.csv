@@ -34,3 +34,9 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (thathu-panjam),Audio check,0,0.0
 2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (thathu-panjam),Cut 3 Shorts,278,4.63
 2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (thathu-panjam),Technical check,329,5.48
+2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (thathu-panjam),Upload video,80,1.33
+2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Full run (sendanar-kali),Voice (Gemini),21,0.35
+2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Full run (sendanar-kali),Word alignment,13,0.22
+2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Full run (sendanar-kali),Audio check,31,0.52
+2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Full run (sendanar-kali),Music & mix,1,0.02
+2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Full run (sendanar-kali),Technical check,9,0.15

@@ -4,4 +4,5 @@ run_id,job,run,started,run_label,kind,video_min,render_s,render_fps,machine_min,
 2026-12-18-dhanushkodi-1964 R3,2026-12-18-dhanushkodi-1964,R3,2026-12-19 10:53,"Re-render, stale pieces wiped",Re-render,11.6,473,44.1,11.6,In sync; held for review
 2026-12-18-dhanushkodi-1964 R4,2026-12-18-dhanushkodi-1964,R4,2026-12-19 11:22,Re-render with bridge animation,Re-render,11.6,292,71.5,10.0,Approved; waiting on YouTube upload cap
 2026-12-19-neethineri-voice R1,2026-12-19-neethineri-voice,R1,2026-12-19 13:44,Female voice test (Neethineri),Full run,3.4,,,12.6,Alignment 7 min (model reload); audio check crashed on line 1 (fixed)
-2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (thathu-panjam),Full run,14.0,621,40.5,23.0,
+2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (thathu-panjam),Full run,14.0,621,40.5,24.3,
+2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Full run (sendanar-kali),Full run,1.3,,,1.2,
