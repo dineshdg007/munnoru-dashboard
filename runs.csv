@@ -6,4 +6,5 @@ run_id,job,run,started,run_label,kind,video_min,render_s,render_fps,machine_min,
 2026-12-19-neethineri-voice R1,2026-12-19-neethineri-voice,R1,2026-12-19 13:44,Female voice test (Neethineri),Full run,3.4,,,12.6,Alignment 7 min (model reload); audio check crashed on line 1 (fixed)
 2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (Thathu panjam famine),Full run,14.0,621,40.5,24.3,Main video and Short 1 public; Shorts 2-3 stopped by an internet drop
 2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Standalone Short (Sendanar kali),Full run,1.3,,,3.5,Published; 3.5 min on the Mac
-2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Full run (margazhi-kolam),Full run,1.2,,,1.2,
+2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Full run (margazhi-kolam),Full run,1.2,,,8.2,
+2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-24 22:17,Full run (mamallapuram-seven-temples),Full run,13.3,327,73.0,12.9,
