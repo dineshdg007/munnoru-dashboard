@@ -38,4 +38,4 @@ date,area,issue,impact,root_cause,fix,status
 2026-12-19,Voice,No voice quota left to re-voice flagged parts 4 and 5,First takes kept for those parts,Free tier allows 10 voice requests a day,Planned: keep quota in reserve for retakes,Open
 2026-12-20,YouTube,Mac lost internet while uploading Shorts,Thathu panjam marked failed; Shorts 2 and 3 not uploaded,Network drop (name lookup failed) is not retried,Planned: treat network errors like the upload cap and retry later,Open
 2026-12-19,Dashboard,Dashboard website not pushed to GitHub,Website copy of the dashboard is out of date,No GitHub sign-in saved on the Mac for the service,Planned: save a GitHub token for the service,Open
-2026-12-23,Archive,Google Drive archive not done,Storyboards and images not backed up; local media kept,Google Drive not authorised,Run `munnoru auth-drive` once on the Mac,Open
+2026-12-23,Archive,Google Drive archive not done,Storyboards and images not backed up; local media kept,Google Drive not authorised,Drive authorised; Mamallapuram archived on 23 Dec,Fixed
