@@ -92,3 +92,8 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Full run (kallanai),Audio check,20,0.33
 2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Full run (kallanai),Music & mix,1,0.02
 2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Full run (kallanai),Technical check,8,0.13
+2026-12-27-triplicane-name R1,2026-12-27-triplicane-name,R1,2026-12-27 13:46,Full run (triplicane-name),Voice (Gemini),19,0.32
+2026-12-27-triplicane-name R1,2026-12-27-triplicane-name,R1,2026-12-27 13:46,Full run (triplicane-name),Word alignment,10,0.17
+2026-12-27-triplicane-name R1,2026-12-27-triplicane-name,R1,2026-12-27 13:46,Full run (triplicane-name),Audio check,19,0.32
+2026-12-27-triplicane-name R1,2026-12-27-triplicane-name,R1,2026-12-27 13:46,Full run (triplicane-name),Music & mix,1,0.02
+2026-12-27-triplicane-name R1,2026-12-27-triplicane-name,R1,2026-12-27 13:46,Full run (triplicane-name),Technical check,8,0.13
