@@ -67,3 +67,8 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-27-coimbatore-manchester R1,2026-12-27-coimbatore-manchester,R1,2026-12-27 22:36,Full run (coimbatore-manchester),Cut 3 Shorts,105,1.75
 2026-12-27-coimbatore-manchester R1,2026-12-27-coimbatore-manchester,R1,2026-12-27 22:36,Full run (coimbatore-manchester),Technical check,126,2.1
 2026-12-27-coimbatore-manchester R1,2026-12-27-coimbatore-manchester,R1,2026-12-27 22:36,Full run (coimbatore-manchester),Audio check,238,3.97
+2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-28 07:40,Full run (nandi-mattu-pongal),Voice (Gemini),20,0.33
+2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-28 07:40,Full run (nandi-mattu-pongal),Word alignment,15,0.25
+2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-28 07:40,Full run (nandi-mattu-pongal),Audio check,31,0.52
+2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-28 07:40,Full run (nandi-mattu-pongal),Music & mix,1,0.02
+2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-28 07:40,Full run (nandi-mattu-pongal),Technical check,9,0.15
