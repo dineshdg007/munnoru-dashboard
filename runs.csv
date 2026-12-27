@@ -13,8 +13,9 @@ run_id,job,run,started,run_label,kind,video_min,render_s,render_fps,machine_min,
 2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-27 07:40,Full run (nandi-mattu-pongal),Full run,1.1,,,1.3,Ready to watch
 2026-12-27-coimbatore-manchester R2,2026-12-27-coimbatore-manchester,R2,2026-12-27 07:49,"Re-render, two drawings fixed (Coimbatore)",Re-render,11.0,425,46.6,11.6,Followed by one more round of scene changes
 2026-12-27-coimbatore-manchester R3,2026-12-27-coimbatore-manchester,R3,2026-12-27 08:01,"Re-render, final scenes and thumbnail (Coimbatore)",Re-render,11.0,177,23.3,10.8,Published 27 Dec; 3 Shorts set for 28 Dec; archived to Drive
-2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,Full run (madras-first-railway),Full run,11.4,242,85.0,8.4,Followed by another run
+2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,First full run (Madras railway),Full run,11.6,242,85.0,8.4,8.4 min on the Mac; two pictures to fix
 2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Full run (kallanai),Full run,0.9,,,0.9,Ready to watch
 2026-12-27-triplicane-name R1,2026-12-27-triplicane-name,R1,2026-12-27 13:46,Full run (triplicane-name),Full run,0.9,,,0.9,Ready to watch
 2026-12-27-velu-nachiyar R1,2026-12-27-velu-nachiyar,R1,2026-12-27 13:48,Full run (velu-nachiyar),Full run,10.1,297,61.4,12.1,Ready to watch
-2026-12-28-madras-first-railway R2,2026-12-28-madras-first-railway,R2,2026-12-27 14:07,Re-render (madras-first-railway),Re-render,11.4,186,23.6,7.8,In progress
+2026-12-28-madras-first-railway R2,2026-12-28-madras-first-railway,R2,2026-12-27 14:07,"Re-render, two pictures fixed (Madras railway)",Re-render,11.6,186,23.6,7.8,Ready to watch
+2026-12-28-madras-first-railway R3,2026-12-28-madras-first-railway,R3,2026-12-27 14:39,"Voice part 5 of 6 again, Egmore date and one drawing fixed (Madras railway)",Full run,11.6,134,62.7,7.1,Ready to watch

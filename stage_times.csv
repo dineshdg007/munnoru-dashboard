@@ -80,13 +80,13 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-27-coimbatore-manchester R3,2026-12-27-coimbatore-manchester,R3,2026-12-27 08:01,"Re-render, final scenes and thumbnail (Coimbatore)",Technical check,290,4.83
 2026-12-27-coimbatore-manchester R3,2026-12-27-coimbatore-manchester,R3,2026-12-27 08:01,"Re-render, final scenes and thumbnail (Coimbatore)",Upload video,123,2.05
 2026-12-27-coimbatore-manchester R3,2026-12-27-coimbatore-manchester,R3,2026-12-27 08:01,"Re-render, final scenes and thumbnail (Coimbatore)",Upload Shorts,60,1.0
-2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,Full run (madras-first-railway),Voice (Gemini),18,0.3
-2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,Full run (madras-first-railway),Word alignment,35,0.58
-2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,Full run (madras-first-railway),Music & mix,8,0.13
-2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,Full run (madras-first-railway),Render video,242,4.03
-2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,Full run (madras-first-railway),Cut 3 Shorts,97,1.62
-2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,Full run (madras-first-railway),Technical check,114,1.9
-2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,Full run (madras-first-railway),Audio check,204,3.4
+2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,First full run (Madras railway),Voice (Gemini),18,0.3
+2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,First full run (Madras railway),Word alignment,35,0.58
+2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,First full run (Madras railway),Music & mix,8,0.13
+2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,First full run (Madras railway),Render video,242,4.03
+2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,First full run (Madras railway),Cut 3 Shorts,97,1.62
+2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,First full run (Madras railway),Technical check,114,1.9
+2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,First full run (Madras railway),Audio check,204,3.4
 2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Full run (kallanai),Voice (Gemini),18,0.3
 2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Full run (kallanai),Word alignment,9,0.15
 2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Full run (kallanai),Audio check,20,0.33
@@ -104,7 +104,14 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-27-velu-nachiyar R1,2026-12-27-velu-nachiyar,R1,2026-12-27 13:48,Full run (velu-nachiyar),Cut 3 Shorts,131,2.18
 2026-12-27-velu-nachiyar R1,2026-12-27-velu-nachiyar,R1,2026-12-27 13:48,Full run (velu-nachiyar),Technical check,146,2.43
 2026-12-27-velu-nachiyar R1,2026-12-27-velu-nachiyar,R1,2026-12-27 13:48,Full run (velu-nachiyar),Audio check,262,4.37
-2026-12-28-madras-first-railway R2,2026-12-28-madras-first-railway,R2,2026-12-27 14:07,Re-render (madras-first-railway),Render video,186,3.1
-2026-12-28-madras-first-railway R2,2026-12-28-madras-first-railway,R2,2026-12-27 14:07,Re-render (madras-first-railway),Cut 3 Shorts,179,2.98
-2026-12-28-madras-first-railway R2,2026-12-28-madras-first-railway,R2,2026-12-27 14:07,Re-render (madras-first-railway),Technical check,197,3.28
-2026-12-28-madras-first-railway R2,2026-12-28-madras-first-railway,R2,2026-12-27 14:07,Re-render (madras-first-railway),Audio check,282,4.7
+2026-12-28-madras-first-railway R2,2026-12-28-madras-first-railway,R2,2026-12-27 14:07,"Re-render, two pictures fixed (Madras railway)",Render video,186,3.1
+2026-12-28-madras-first-railway R2,2026-12-28-madras-first-railway,R2,2026-12-27 14:07,"Re-render, two pictures fixed (Madras railway)",Cut 3 Shorts,179,2.98
+2026-12-28-madras-first-railway R2,2026-12-28-madras-first-railway,R2,2026-12-27 14:07,"Re-render, two pictures fixed (Madras railway)",Technical check,197,3.28
+2026-12-28-madras-first-railway R2,2026-12-28-madras-first-railway,R2,2026-12-27 14:07,"Re-render, two pictures fixed (Madras railway)",Audio check,282,4.7
+2026-12-28-madras-first-railway R3,2026-12-28-madras-first-railway,R3,2026-12-27 14:39,"Voice part 5 of 6 again, Egmore date and one drawing fixed (Madras railway)",Voice (Gemini),28,0.47
+2026-12-28-madras-first-railway R3,2026-12-28-madras-first-railway,R3,2026-12-27 14:39,"Voice part 5 of 6 again, Egmore date and one drawing fixed (Madras railway)",Word alignment,36,0.6
+2026-12-28-madras-first-railway R3,2026-12-28-madras-first-railway,R3,2026-12-27 14:39,"Voice part 5 of 6 again, Egmore date and one drawing fixed (Madras railway)",Music & mix,7,0.12
+2026-12-28-madras-first-railway R3,2026-12-28-madras-first-railway,R3,2026-12-27 14:39,"Voice part 5 of 6 again, Egmore date and one drawing fixed (Madras railway)",Render video,134,2.23
+2026-12-28-madras-first-railway R3,2026-12-28-madras-first-railway,R3,2026-12-27 14:39,"Voice part 5 of 6 again, Egmore date and one drawing fixed (Madras railway)",Cut 3 Shorts,112,1.87
+2026-12-28-madras-first-railway R3,2026-12-28-madras-first-railway,R3,2026-12-27 14:39,"Voice part 5 of 6 again, Egmore date and one drawing fixed (Madras railway)",Technical check,132,2.2
+2026-12-28-madras-first-railway R3,2026-12-28-madras-first-railway,R3,2026-12-27 14:39,"Voice part 5 of 6 again, Egmore date and one drawing fixed (Madras railway)",Audio check,220,3.67
