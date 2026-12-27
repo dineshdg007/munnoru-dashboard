@@ -47,36 +47,43 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Full run (margazhi-kolam),Music & mix,1,0.02
 2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Full run (margazhi-kolam),Technical check,11,0.18
 2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Full run (margazhi-kolam),Upload Shorts,415,6.92
-2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-24 22:17,Full run (Mamallapuram seven temples),Voice (Gemini),148,2.47
-2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-24 22:17,Full run (Mamallapuram seven temples),Word alignment,49,0.82
-2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-24 22:17,Full run (Mamallapuram seven temples),Music & mix,11,0.18
-2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-24 22:17,Full run (Mamallapuram seven temples),Render video,327,5.45
-2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-24 22:17,Full run (Mamallapuram seven temples),Cut 3 Shorts,77,1.28
-2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-24 22:17,Full run (Mamallapuram seven temples),Technical check,119,1.98
-2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-24 22:17,Full run (Mamallapuram seven temples),Audio check,242,4.03
-2026-12-24-mamallapuram-seven-temples R2,2026-12-24-mamallapuram-seven-temples,R2,2026-12-24 22:35,Re-render (Mamallapuram seven temples),Render video,363,6.05
-2026-12-24-mamallapuram-seven-temples R2,2026-12-24-mamallapuram-seven-temples,R2,2026-12-24 22:35,Re-render (Mamallapuram seven temples),Cut 3 Shorts,82,1.37
-2026-12-24-mamallapuram-seven-temples R2,2026-12-24-mamallapuram-seven-temples,R2,2026-12-24 22:35,Re-render (Mamallapuram seven temples),Technical check,262,4.37
-2026-12-24-mamallapuram-seven-temples R2,2026-12-24-mamallapuram-seven-temples,R2,2026-12-24 22:35,Re-render (Mamallapuram seven temples),Music & mix,12,0.2
-2026-12-24-mamallapuram-seven-temples R2,2026-12-24-mamallapuram-seven-temples,R2,2026-12-24 22:35,Re-render (Mamallapuram seven temples),Upload video,772,12.87
-2026-12-24-mamallapuram-seven-temples R2,2026-12-24-mamallapuram-seven-temples,R2,2026-12-24 22:35,Re-render (Mamallapuram seven temples),Upload Shorts,91,1.52
-2026-12-27-coimbatore-manchester R1,2026-12-27-coimbatore-manchester,R1,2026-12-27 22:36,Full run (coimbatore-manchester),Voice (Gemini),133,2.22
-2026-12-27-coimbatore-manchester R1,2026-12-27-coimbatore-manchester,R1,2026-12-27 22:36,Full run (coimbatore-manchester),Word alignment,48,0.8
-2026-12-27-coimbatore-manchester R1,2026-12-27-coimbatore-manchester,R1,2026-12-27 22:36,Full run (coimbatore-manchester),Music & mix,9,0.15
-2026-12-27-coimbatore-manchester R1,2026-12-27-coimbatore-manchester,R1,2026-12-27 22:36,Full run (coimbatore-manchester),Render video,439,7.32
-2026-12-27-coimbatore-manchester R1,2026-12-27-coimbatore-manchester,R1,2026-12-27 22:36,Full run (coimbatore-manchester),Cut 3 Shorts,105,1.75
-2026-12-27-coimbatore-manchester R1,2026-12-27-coimbatore-manchester,R1,2026-12-27 22:36,Full run (coimbatore-manchester),Technical check,126,2.1
-2026-12-27-coimbatore-manchester R1,2026-12-27-coimbatore-manchester,R1,2026-12-27 22:36,Full run (coimbatore-manchester),Audio check,238,3.97
-2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-28 07:40,Full run (nandi-mattu-pongal),Voice (Gemini),20,0.33
-2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-28 07:40,Full run (nandi-mattu-pongal),Word alignment,15,0.25
-2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-28 07:40,Full run (nandi-mattu-pongal),Audio check,31,0.52
-2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-28 07:40,Full run (nandi-mattu-pongal),Music & mix,1,0.02
-2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-28 07:40,Full run (nandi-mattu-pongal),Technical check,9,0.15
-2026-12-27-coimbatore-manchester R2,2026-12-27-coimbatore-manchester,R2,2026-12-28 07:49,Re-render (coimbatore-manchester),Render video,425,7.08
-2026-12-27-coimbatore-manchester R2,2026-12-27-coimbatore-manchester,R2,2026-12-28 07:49,Re-render (coimbatore-manchester),Cut 3 Shorts,263,4.38
-2026-12-27-coimbatore-manchester R2,2026-12-27-coimbatore-manchester,R2,2026-12-28 07:49,Re-render (coimbatore-manchester),Technical check,269,4.48
-2026-12-27-coimbatore-manchester R3,2026-12-27-coimbatore-manchester,R3,2026-12-28 08:01,Re-render (coimbatore-manchester),Render video,177,2.95
-2026-12-27-coimbatore-manchester R3,2026-12-27-coimbatore-manchester,R3,2026-12-28 08:01,Re-render (coimbatore-manchester),Cut 3 Shorts,217,3.62
-2026-12-27-coimbatore-manchester R3,2026-12-27-coimbatore-manchester,R3,2026-12-28 08:01,Re-render (coimbatore-manchester),Technical check,290,4.83
-2026-12-27-coimbatore-manchester R3,2026-12-27-coimbatore-manchester,R3,2026-12-28 08:01,Re-render (coimbatore-manchester),Upload video,123,2.05
-2026-12-27-coimbatore-manchester R3,2026-12-27-coimbatore-manchester,R3,2026-12-28 08:01,Re-render (coimbatore-manchester),Upload Shorts,60,1.0
+2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-23 22:17,Full run (Mamallapuram seven temples),Voice (Gemini),148,2.47
+2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-23 22:17,Full run (Mamallapuram seven temples),Word alignment,49,0.82
+2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-23 22:17,Full run (Mamallapuram seven temples),Music & mix,11,0.18
+2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-23 22:17,Full run (Mamallapuram seven temples),Render video,327,5.45
+2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-23 22:17,Full run (Mamallapuram seven temples),Cut 3 Shorts,77,1.28
+2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-23 22:17,Full run (Mamallapuram seven temples),Technical check,119,1.98
+2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-23 22:17,Full run (Mamallapuram seven temples),Audio check,242,4.03
+2026-12-24-mamallapuram-seven-temples R2,2026-12-24-mamallapuram-seven-temples,R2,2026-12-23 22:35,Re-render (Mamallapuram seven temples),Render video,363,6.05
+2026-12-24-mamallapuram-seven-temples R2,2026-12-24-mamallapuram-seven-temples,R2,2026-12-23 22:35,Re-render (Mamallapuram seven temples),Cut 3 Shorts,82,1.37
+2026-12-24-mamallapuram-seven-temples R2,2026-12-24-mamallapuram-seven-temples,R2,2026-12-23 22:35,Re-render (Mamallapuram seven temples),Technical check,262,4.37
+2026-12-24-mamallapuram-seven-temples R2,2026-12-24-mamallapuram-seven-temples,R2,2026-12-23 22:35,Re-render (Mamallapuram seven temples),Music & mix,12,0.2
+2026-12-24-mamallapuram-seven-temples R2,2026-12-24-mamallapuram-seven-temples,R2,2026-12-23 22:35,Re-render (Mamallapuram seven temples),Upload video,772,12.87
+2026-12-24-mamallapuram-seven-temples R2,2026-12-24-mamallapuram-seven-temples,R2,2026-12-23 22:35,Re-render (Mamallapuram seven temples),Upload Shorts,91,1.52
+2026-12-27-coimbatore-manchester R1,2026-12-27-coimbatore-manchester,R1,2026-12-26 22:36,First full run (Coimbatore),Voice (Gemini),133,2.22
+2026-12-27-coimbatore-manchester R1,2026-12-27-coimbatore-manchester,R1,2026-12-26 22:36,First full run (Coimbatore),Word alignment,48,0.8
+2026-12-27-coimbatore-manchester R1,2026-12-27-coimbatore-manchester,R1,2026-12-26 22:36,First full run (Coimbatore),Music & mix,9,0.15
+2026-12-27-coimbatore-manchester R1,2026-12-27-coimbatore-manchester,R1,2026-12-26 22:36,First full run (Coimbatore),Render video,439,7.32
+2026-12-27-coimbatore-manchester R1,2026-12-27-coimbatore-manchester,R1,2026-12-26 22:36,First full run (Coimbatore),Cut 3 Shorts,105,1.75
+2026-12-27-coimbatore-manchester R1,2026-12-27-coimbatore-manchester,R1,2026-12-26 22:36,First full run (Coimbatore),Technical check,126,2.1
+2026-12-27-coimbatore-manchester R1,2026-12-27-coimbatore-manchester,R1,2026-12-26 22:36,First full run (Coimbatore),Audio check,238,3.97
+2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-27 07:40,Full run (nandi-mattu-pongal),Voice (Gemini),20,0.33
+2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-27 07:40,Full run (nandi-mattu-pongal),Word alignment,15,0.25
+2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-27 07:40,Full run (nandi-mattu-pongal),Audio check,31,0.52
+2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-27 07:40,Full run (nandi-mattu-pongal),Music & mix,1,0.02
+2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-27 07:40,Full run (nandi-mattu-pongal),Technical check,9,0.15
+2026-12-27-coimbatore-manchester R2,2026-12-27-coimbatore-manchester,R2,2026-12-27 07:49,"Re-render, two drawings fixed (Coimbatore)",Render video,425,7.08
+2026-12-27-coimbatore-manchester R2,2026-12-27-coimbatore-manchester,R2,2026-12-27 07:49,"Re-render, two drawings fixed (Coimbatore)",Cut 3 Shorts,263,4.38
+2026-12-27-coimbatore-manchester R2,2026-12-27-coimbatore-manchester,R2,2026-12-27 07:49,"Re-render, two drawings fixed (Coimbatore)",Technical check,269,4.48
+2026-12-27-coimbatore-manchester R3,2026-12-27-coimbatore-manchester,R3,2026-12-27 08:01,"Re-render, final scenes and thumbnail (Coimbatore)",Render video,177,2.95
+2026-12-27-coimbatore-manchester R3,2026-12-27-coimbatore-manchester,R3,2026-12-27 08:01,"Re-render, final scenes and thumbnail (Coimbatore)",Cut 3 Shorts,217,3.62
+2026-12-27-coimbatore-manchester R3,2026-12-27-coimbatore-manchester,R3,2026-12-27 08:01,"Re-render, final scenes and thumbnail (Coimbatore)",Technical check,290,4.83
+2026-12-27-coimbatore-manchester R3,2026-12-27-coimbatore-manchester,R3,2026-12-27 08:01,"Re-render, final scenes and thumbnail (Coimbatore)",Upload video,123,2.05
+2026-12-27-coimbatore-manchester R3,2026-12-27-coimbatore-manchester,R3,2026-12-27 08:01,"Re-render, final scenes and thumbnail (Coimbatore)",Upload Shorts,60,1.0
+2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,Full run (madras-first-railway),Voice (Gemini),18,0.3
+2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,Full run (madras-first-railway),Word alignment,35,0.58
+2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,Full run (madras-first-railway),Music & mix,8,0.13
+2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,Full run (madras-first-railway),Render video,242,4.03
+2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,Full run (madras-first-railway),Cut 3 Shorts,97,1.62
+2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,Full run (madras-first-railway),Technical check,114,1.9
+2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,Full run (madras-first-railway),Audio check,204,3.4

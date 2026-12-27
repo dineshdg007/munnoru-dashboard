@@ -6,10 +6,11 @@ run_id,job,run,started,run_label,kind,video_min,render_s,render_fps,machine_min,
 2026-12-19-neethineri-voice R1,2026-12-19-neethineri-voice,R1,2026-12-19 13:44,Female voice test (Neethineri),Full run,3.4,,,12.6,Alignment 7 min (model reload); audio check crashed on line 1 (fixed)
 2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (Thathu panjam famine),Full run,14.0,621,40.5,24.3,Main video and Short 1 public; Shorts 2-3 stopped by an internet drop
 2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Standalone Short (Sendanar kali),Full run,1.3,,,3.5,Published; 3.5 min on the Mac
-2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Full run (margazhi-kolam),Full run,1.2,,,8.2,
-2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-24 22:17,Full run (Mamallapuram seven temples),Full run,13.3,327,73.0,12.9,12.9 min on the Mac; video ready for review
-2026-12-24-mamallapuram-seven-temples R2,2026-12-24-mamallapuram-seven-temples,R2,2026-12-24 22:35,Re-render (Mamallapuram seven temples),Re-render,13.3,363,65.7,25.0,25 min; published with 3 Shorts and archived to Drive
-2026-12-27-coimbatore-manchester R1,2026-12-27-coimbatore-manchester,R1,2026-12-27 22:36,Full run (coimbatore-manchester),Full run,11.0,439,45.1,14.4,
-2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-28 07:40,Full run (nandi-mattu-pongal),Full run,1.1,,,1.3,
-2026-12-27-coimbatore-manchester R2,2026-12-27-coimbatore-manchester,R2,2026-12-28 07:49,Re-render (coimbatore-manchester),Re-render,11.0,425,46.6,11.6,
-2026-12-27-coimbatore-manchester R3,2026-12-27-coimbatore-manchester,R3,2026-12-28 08:01,Re-render (coimbatore-manchester),Re-render,11.0,177,23.3,10.8,
+2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Full run (margazhi-kolam),Full run,1.2,,,8.2,Published
+2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-23 22:17,Full run (Mamallapuram seven temples),Full run,13.3,327,73.0,12.9,12.9 min on the Mac; video ready for review
+2026-12-24-mamallapuram-seven-temples R2,2026-12-24-mamallapuram-seven-temples,R2,2026-12-23 22:35,Re-render (Mamallapuram seven temples),Re-render,13.3,363,65.7,25.0,25 min; published with 3 Shorts and archived to Drive
+2026-12-27-coimbatore-manchester R1,2026-12-27-coimbatore-manchester,R1,2026-12-26 22:36,First full run (Coimbatore),Full run,11.0,439,45.1,14.4,14.4 min on the Mac; two drawings to fix
+2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-27 07:40,Full run (nandi-mattu-pongal),Full run,1.1,,,1.3,Ready to watch
+2026-12-27-coimbatore-manchester R2,2026-12-27-coimbatore-manchester,R2,2026-12-27 07:49,"Re-render, two drawings fixed (Coimbatore)",Re-render,11.0,425,46.6,11.6,Followed by one more round of scene changes
+2026-12-27-coimbatore-manchester R3,2026-12-27-coimbatore-manchester,R3,2026-12-27 08:01,"Re-render, final scenes and thumbnail (Coimbatore)",Re-render,11.0,177,23.3,10.8,Published 27 Dec; 3 Shorts set for 28 Dec; archived to Drive
+2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,Full run (madras-first-railway),Full run,11.4,242,85.0,8.4,In progress
