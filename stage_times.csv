@@ -78,3 +78,5 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-27-coimbatore-manchester R3,2026-12-27-coimbatore-manchester,R3,2026-12-28 08:01,Re-render (coimbatore-manchester),Render video,177,2.95
 2026-12-27-coimbatore-manchester R3,2026-12-27-coimbatore-manchester,R3,2026-12-28 08:01,Re-render (coimbatore-manchester),Cut 3 Shorts,217,3.62
 2026-12-27-coimbatore-manchester R3,2026-12-27-coimbatore-manchester,R3,2026-12-28 08:01,Re-render (coimbatore-manchester),Technical check,290,4.83
+2026-12-27-coimbatore-manchester R3,2026-12-27-coimbatore-manchester,R3,2026-12-28 08:01,Re-render (coimbatore-manchester),Upload video,123,2.05
+2026-12-27-coimbatore-manchester R3,2026-12-27-coimbatore-manchester,R3,2026-12-28 08:01,Re-render (coimbatore-manchester),Upload Shorts,60,1.0
