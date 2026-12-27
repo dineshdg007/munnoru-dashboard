@@ -87,3 +87,8 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,Full run (madras-first-railway),Cut 3 Shorts,97,1.62
 2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,Full run (madras-first-railway),Technical check,114,1.9
 2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,Full run (madras-first-railway),Audio check,204,3.4
+2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Full run (kallanai),Voice (Gemini),18,0.3
+2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Full run (kallanai),Word alignment,9,0.15
+2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Full run (kallanai),Audio check,20,0.33
+2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Full run (kallanai),Music & mix,1,0.02
+2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Full run (kallanai),Technical check,8,0.13
