@@ -32,7 +32,7 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (Thathu panjam famine),Music & mix,45,0.75
 2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (Thathu panjam famine),Render video,621,10.35
 2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (Thathu panjam famine),Audio check,0,0.0
-2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (Thathu panjam famine),Cut 3 Shorts,278,4.63
+2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (Thathu panjam famine),Cut 3 Shorts,318,5.3
 2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (Thathu panjam famine),Technical check,329,5.48
 2026-12-19-thathu-panjam R1,2026-12-19-thathu-panjam,R1,2026-12-19 22:48,Full run (Thathu panjam famine),Upload video,80,1.33
 2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Standalone Short (Sendanar kali),Voice (Gemini),21,0.35
@@ -120,15 +120,15 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-28-madras-first-railway R3,2026-12-28-madras-first-railway,R3,2026-12-27 14:39,"Voice part 5 of 6 again, Egmore date and one drawing fixed (Madras railway)",Audio check,220,3.67
 2026-12-28-madras-first-railway R3,2026-12-28-madras-first-railway,R3,2026-12-27 14:39,"Voice part 5 of 6 again, Egmore date and one drawing fixed (Madras railway)",Upload video,149,2.48
 2026-12-28-madras-first-railway R3,2026-12-28-madras-first-railway,R3,2026-12-27 14:39,"Voice part 5 of 6 again, Egmore date and one drawing fixed (Madras railway)",Upload Shorts,88,1.47
-2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Full run (velu-nachiyar),Voice (Gemini),47,0.78
-2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Full run (velu-nachiyar),Word alignment,34,0.57
-2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Full run (velu-nachiyar),Music & mix,7,0.12
-2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Full run (velu-nachiyar),Render video,399,6.65
-2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Full run (velu-nachiyar),Cut 3 Shorts,119,1.98
-2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Full run (velu-nachiyar),Technical check,140,2.33
-2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Full run (velu-nachiyar),Audio check,252,4.2
-2026-12-27-velu-nachiyar R3,2026-12-27-velu-nachiyar,R3,2026-12-28 14:21,Re-render (velu-nachiyar),Render video,64,1.07
-2026-12-27-velu-nachiyar R3,2026-12-27-velu-nachiyar,R3,2026-12-28 14:21,Re-render (velu-nachiyar),Cut 3 Shorts,34,0.57
-2026-12-27-velu-nachiyar R3,2026-12-27-velu-nachiyar,R3,2026-12-28 14:21,Re-render (velu-nachiyar),Technical check,99,1.65
-2026-12-27-velu-nachiyar R3,2026-12-27-velu-nachiyar,R3,2026-12-28 14:21,Re-render (velu-nachiyar),Upload video,142,2.37
-2026-12-27-velu-nachiyar R3,2026-12-27-velu-nachiyar,R3,2026-12-28 14:21,Re-render (velu-nachiyar),Upload Shorts,67,1.12
+2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Voice finished and full render (Velu Nachiyar),Voice (Gemini),47,0.78
+2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Voice finished and full render (Velu Nachiyar),Word alignment,34,0.57
+2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Voice finished and full render (Velu Nachiyar),Music & mix,7,0.12
+2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Voice finished and full render (Velu Nachiyar),Render video,399,6.65
+2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Voice finished and full render (Velu Nachiyar),Cut 3 Shorts,119,1.98
+2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Voice finished and full render (Velu Nachiyar),Technical check,140,2.33
+2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Voice finished and full render (Velu Nachiyar),Audio check,252,4.2
+2026-12-27-velu-nachiyar R3,2026-12-27-velu-nachiyar,R3,2026-12-28 14:21,"Small redraw, 9 of 56 pieces (Velu Nachiyar)",Render video,64,1.07
+2026-12-27-velu-nachiyar R3,2026-12-27-velu-nachiyar,R3,2026-12-28 14:21,"Small redraw, 9 of 56 pieces (Velu Nachiyar)",Cut 3 Shorts,34,0.57
+2026-12-27-velu-nachiyar R3,2026-12-27-velu-nachiyar,R3,2026-12-28 14:21,"Small redraw, 9 of 56 pieces (Velu Nachiyar)",Technical check,99,1.65
+2026-12-27-velu-nachiyar R3,2026-12-27-velu-nachiyar,R3,2026-12-28 14:21,"Small redraw, 9 of 56 pieces (Velu Nachiyar)",Upload video,142,2.37
+2026-12-27-velu-nachiyar R3,2026-12-27-velu-nachiyar,R3,2026-12-28 14:21,"Small redraw, 9 of 56 pieces (Velu Nachiyar)",Upload Shorts,67,1.12
