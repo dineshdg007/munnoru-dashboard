@@ -127,3 +127,6 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Full run (velu-nachiyar),Cut 3 Shorts,119,1.98
 2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Full run (velu-nachiyar),Technical check,140,2.33
 2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Full run (velu-nachiyar),Audio check,252,4.2
+2026-12-27-velu-nachiyar R3,2026-12-27-velu-nachiyar,R3,2026-12-28 14:21,Re-render (velu-nachiyar),Render video,64,1.07
+2026-12-27-velu-nachiyar R3,2026-12-27-velu-nachiyar,R3,2026-12-28 14:21,Re-render (velu-nachiyar),Cut 3 Shorts,34,0.57
+2026-12-27-velu-nachiyar R3,2026-12-27-velu-nachiyar,R3,2026-12-28 14:21,Re-render (velu-nachiyar),Technical check,99,1.65
