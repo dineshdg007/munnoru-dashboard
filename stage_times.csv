@@ -143,3 +143,8 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-29-kanu-pidi R1,2026-12-29-kanu-pidi,R1,2026-12-28 18:46,Full run (kanu-pidi),Audio check,47,0.78
 2026-12-29-kanu-pidi R1,2026-12-29-kanu-pidi,R1,2026-12-28 18:46,Full run (kanu-pidi),Music & mix,0,0.0
 2026-12-29-kanu-pidi R1,2026-12-29-kanu-pidi,R1,2026-12-28 18:46,Full run (kanu-pidi),Technical check,5,0.08
+2026-12-29-thai-pongal R1,2026-12-29-thai-pongal,R1,2026-12-28 18:48,Full run (thai-pongal),Voice (Gemini),13,0.22
+2026-12-29-thai-pongal R1,2026-12-29-thai-pongal,R1,2026-12-28 18:48,Full run (thai-pongal),Word alignment,13,0.22
+2026-12-29-thai-pongal R1,2026-12-29-thai-pongal,R1,2026-12-28 18:48,Full run (thai-pongal),Audio check,21,0.35
+2026-12-29-thai-pongal R1,2026-12-29-thai-pongal,R1,2026-12-28 18:48,Full run (thai-pongal),Music & mix,0,0.0
+2026-12-29-thai-pongal R1,2026-12-29-thai-pongal,R1,2026-12-28 18:48,Full run (thai-pongal),Technical check,4,0.07
