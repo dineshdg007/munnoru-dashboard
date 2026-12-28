@@ -41,12 +41,12 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Standalone Short (Sendanar kali),Music & mix,1,0.02
 2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Standalone Short (Sendanar kali),Technical check,9,0.15
 2026-12-23-sendanar-kali R1,2026-12-23-sendanar-kali,R1,2026-12-23 20:35,Standalone Short (Sendanar kali),Upload Shorts,135,2.25
-2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Full run (margazhi-kolam),Voice (Gemini),25,0.42
-2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Full run (margazhi-kolam),Word alignment,11,0.18
-2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Full run (margazhi-kolam),Audio check,28,0.47
-2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Full run (margazhi-kolam),Music & mix,1,0.02
-2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Full run (margazhi-kolam),Technical check,11,0.18
-2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Full run (margazhi-kolam),Upload Shorts,415,6.92
+2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Standalone Short (Margazhi kolam),Voice (Gemini),25,0.42
+2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Standalone Short (Margazhi kolam),Word alignment,11,0.18
+2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Standalone Short (Margazhi kolam),Audio check,28,0.47
+2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Standalone Short (Margazhi kolam),Music & mix,1,0.02
+2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Standalone Short (Margazhi kolam),Technical check,11,0.18
+2026-12-23-margazhi-kolam R1,2026-12-23-margazhi-kolam,R1,2026-12-23 21:17,Standalone Short (Margazhi kolam),Upload Shorts,415,6.92
 2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-23 22:17,Full run (Mamallapuram seven temples),Voice (Gemini),148,2.47
 2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-23 22:17,Full run (Mamallapuram seven temples),Word alignment,49,0.82
 2026-12-24-mamallapuram-seven-temples R1,2026-12-24-mamallapuram-seven-temples,R1,2026-12-23 22:17,Full run (Mamallapuram seven temples),Music & mix,11,0.18
@@ -67,11 +67,12 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-27-coimbatore-manchester R1,2026-12-27-coimbatore-manchester,R1,2026-12-26 22:36,First full run (Coimbatore),Cut 3 Shorts,105,1.75
 2026-12-27-coimbatore-manchester R1,2026-12-27-coimbatore-manchester,R1,2026-12-26 22:36,First full run (Coimbatore),Technical check,126,2.1
 2026-12-27-coimbatore-manchester R1,2026-12-27-coimbatore-manchester,R1,2026-12-26 22:36,First full run (Coimbatore),Audio check,238,3.97
-2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-27 07:40,Full run (nandi-mattu-pongal),Voice (Gemini),20,0.33
-2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-27 07:40,Full run (nandi-mattu-pongal),Word alignment,15,0.25
-2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-27 07:40,Full run (nandi-mattu-pongal),Audio check,31,0.52
-2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-27 07:40,Full run (nandi-mattu-pongal),Music & mix,1,0.02
-2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-27 07:40,Full run (nandi-mattu-pongal),Technical check,9,0.15
+2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-27 07:40,"Standalone Short (Nandi, Mattu Pongal)",Voice (Gemini),20,0.33
+2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-27 07:40,"Standalone Short (Nandi, Mattu Pongal)",Word alignment,15,0.25
+2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-27 07:40,"Standalone Short (Nandi, Mattu Pongal)",Audio check,31,0.52
+2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-27 07:40,"Standalone Short (Nandi, Mattu Pongal)",Music & mix,1,0.02
+2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-27 07:40,"Standalone Short (Nandi, Mattu Pongal)",Technical check,9,0.15
+2026-12-27-nandi-mattu-pongal R1,2026-12-27-nandi-mattu-pongal,R1,2026-12-27 07:40,"Standalone Short (Nandi, Mattu Pongal)",Upload Shorts,46,0.77
 2026-12-27-coimbatore-manchester R2,2026-12-27-coimbatore-manchester,R2,2026-12-27 07:49,"Re-render, two drawings fixed (Coimbatore)",Render video,425,7.08
 2026-12-27-coimbatore-manchester R2,2026-12-27-coimbatore-manchester,R2,2026-12-27 07:49,"Re-render, two drawings fixed (Coimbatore)",Cut 3 Shorts,263,4.38
 2026-12-27-coimbatore-manchester R2,2026-12-27-coimbatore-manchester,R2,2026-12-27 07:49,"Re-render, two drawings fixed (Coimbatore)",Technical check,269,4.48
@@ -87,23 +88,25 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,First full run (Madras railway),Cut 3 Shorts,97,1.62
 2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,First full run (Madras railway),Technical check,114,1.9
 2026-12-28-madras-first-railway R1,2026-12-28-madras-first-railway,R1,2026-12-27 13:35,First full run (Madras railway),Audio check,204,3.4
-2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Full run (kallanai),Voice (Gemini),18,0.3
-2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Full run (kallanai),Word alignment,9,0.15
-2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Full run (kallanai),Audio check,20,0.33
-2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Full run (kallanai),Music & mix,1,0.02
-2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Full run (kallanai),Technical check,8,0.13
-2026-12-27-triplicane-name R1,2026-12-27-triplicane-name,R1,2026-12-27 13:46,Full run (triplicane-name),Voice (Gemini),19,0.32
-2026-12-27-triplicane-name R1,2026-12-27-triplicane-name,R1,2026-12-27 13:46,Full run (triplicane-name),Word alignment,10,0.17
-2026-12-27-triplicane-name R1,2026-12-27-triplicane-name,R1,2026-12-27 13:46,Full run (triplicane-name),Audio check,19,0.32
-2026-12-27-triplicane-name R1,2026-12-27-triplicane-name,R1,2026-12-27 13:46,Full run (triplicane-name),Music & mix,1,0.02
-2026-12-27-triplicane-name R1,2026-12-27-triplicane-name,R1,2026-12-27 13:46,Full run (triplicane-name),Technical check,8,0.13
-2026-12-27-velu-nachiyar R1,2026-12-27-velu-nachiyar,R1,2026-12-27 13:48,Full run (velu-nachiyar),Voice (Gemini),125,2.08
-2026-12-27-velu-nachiyar R1,2026-12-27-velu-nachiyar,R1,2026-12-27 13:48,Full run (velu-nachiyar),Word alignment,32,0.53
-2026-12-27-velu-nachiyar R1,2026-12-27-velu-nachiyar,R1,2026-12-27 13:48,Full run (velu-nachiyar),Music & mix,7,0.12
-2026-12-27-velu-nachiyar R1,2026-12-27-velu-nachiyar,R1,2026-12-27 13:48,Full run (velu-nachiyar),Render video,297,4.95
-2026-12-27-velu-nachiyar R1,2026-12-27-velu-nachiyar,R1,2026-12-27 13:48,Full run (velu-nachiyar),Cut 3 Shorts,131,2.18
-2026-12-27-velu-nachiyar R1,2026-12-27-velu-nachiyar,R1,2026-12-27 13:48,Full run (velu-nachiyar),Technical check,146,2.43
-2026-12-27-velu-nachiyar R1,2026-12-27-velu-nachiyar,R1,2026-12-27 13:48,Full run (velu-nachiyar),Audio check,262,4.37
+2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Standalone Short (Kallanai),Voice (Gemini),18,0.3
+2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Standalone Short (Kallanai),Word alignment,9,0.15
+2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Standalone Short (Kallanai),Audio check,20,0.33
+2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Standalone Short (Kallanai),Music & mix,1,0.02
+2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Standalone Short (Kallanai),Technical check,8,0.13
+2026-12-27-kallanai R1,2026-12-27-kallanai,R1,2026-12-27 13:44,Standalone Short (Kallanai),Upload Shorts,58,0.97
+2026-12-27-triplicane-name R1,2026-12-27-triplicane-name,R1,2026-12-27 13:46,Standalone Short (Triplicane name),Voice (Gemini),19,0.32
+2026-12-27-triplicane-name R1,2026-12-27-triplicane-name,R1,2026-12-27 13:46,Standalone Short (Triplicane name),Word alignment,10,0.17
+2026-12-27-triplicane-name R1,2026-12-27-triplicane-name,R1,2026-12-27 13:46,Standalone Short (Triplicane name),Audio check,19,0.32
+2026-12-27-triplicane-name R1,2026-12-27-triplicane-name,R1,2026-12-27 13:46,Standalone Short (Triplicane name),Music & mix,1,0.02
+2026-12-27-triplicane-name R1,2026-12-27-triplicane-name,R1,2026-12-27 13:46,Standalone Short (Triplicane name),Technical check,8,0.13
+2026-12-27-triplicane-name R1,2026-12-27-triplicane-name,R1,2026-12-27 13:46,Standalone Short (Triplicane name),Upload Shorts,59,0.98
+2026-12-27-velu-nachiyar R1,2026-12-27-velu-nachiyar,R1,2026-12-27 13:48,First full run (Velu Nachiyar),Voice (Gemini),125,2.08
+2026-12-27-velu-nachiyar R1,2026-12-27-velu-nachiyar,R1,2026-12-27 13:48,First full run (Velu Nachiyar),Word alignment,32,0.53
+2026-12-27-velu-nachiyar R1,2026-12-27-velu-nachiyar,R1,2026-12-27 13:48,First full run (Velu Nachiyar),Music & mix,7,0.12
+2026-12-27-velu-nachiyar R1,2026-12-27-velu-nachiyar,R1,2026-12-27 13:48,First full run (Velu Nachiyar),Render video,297,4.95
+2026-12-27-velu-nachiyar R1,2026-12-27-velu-nachiyar,R1,2026-12-27 13:48,First full run (Velu Nachiyar),Cut 3 Shorts,131,2.18
+2026-12-27-velu-nachiyar R1,2026-12-27-velu-nachiyar,R1,2026-12-27 13:48,First full run (Velu Nachiyar),Technical check,146,2.43
+2026-12-27-velu-nachiyar R1,2026-12-27-velu-nachiyar,R1,2026-12-27 13:48,First full run (Velu Nachiyar),Audio check,262,4.37
 2026-12-28-madras-first-railway R2,2026-12-28-madras-first-railway,R2,2026-12-27 14:07,"Re-render, two pictures fixed (Madras railway)",Render video,186,3.1
 2026-12-28-madras-first-railway R2,2026-12-28-madras-first-railway,R2,2026-12-27 14:07,"Re-render, two pictures fixed (Madras railway)",Cut 3 Shorts,179,2.98
 2026-12-28-madras-first-railway R2,2026-12-28-madras-first-railway,R2,2026-12-27 14:07,"Re-render, two pictures fixed (Madras railway)",Technical check,197,3.28
@@ -117,3 +120,10 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-28-madras-first-railway R3,2026-12-28-madras-first-railway,R3,2026-12-27 14:39,"Voice part 5 of 6 again, Egmore date and one drawing fixed (Madras railway)",Audio check,220,3.67
 2026-12-28-madras-first-railway R3,2026-12-28-madras-first-railway,R3,2026-12-27 14:39,"Voice part 5 of 6 again, Egmore date and one drawing fixed (Madras railway)",Upload video,149,2.48
 2026-12-28-madras-first-railway R3,2026-12-28-madras-first-railway,R3,2026-12-27 14:39,"Voice part 5 of 6 again, Egmore date and one drawing fixed (Madras railway)",Upload Shorts,88,1.47
+2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Full run (velu-nachiyar),Voice (Gemini),47,0.78
+2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Full run (velu-nachiyar),Word alignment,34,0.57
+2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Full run (velu-nachiyar),Music & mix,7,0.12
+2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Full run (velu-nachiyar),Render video,399,6.65
+2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Full run (velu-nachiyar),Cut 3 Shorts,119,1.98
+2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Full run (velu-nachiyar),Technical check,140,2.33
+2026-12-27-velu-nachiyar R2,2026-12-27-velu-nachiyar,R2,2026-12-28 13:35,Full run (velu-nachiyar),Audio check,252,4.2
