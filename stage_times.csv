@@ -173,3 +173,5 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-29-tenkasi-iron-age R3,2026-12-29-tenkasi-iron-age,R3,2026-12-30 15:32,Re-render (tenkasi-iron-age),Render video,142,2.37
 2026-12-29-tenkasi-iron-age R3,2026-12-29-tenkasi-iron-age,R3,2026-12-30 15:32,Re-render (tenkasi-iron-age),Cut 3 Shorts,181,3.02
 2026-12-29-tenkasi-iron-age R3,2026-12-29-tenkasi-iron-age,R3,2026-12-30 15:32,Re-render (tenkasi-iron-age),Technical check,216,3.6
+2026-12-29-tenkasi-iron-age R3,2026-12-29-tenkasi-iron-age,R3,2026-12-30 15:32,Re-render (tenkasi-iron-age),Upload video,162,2.7
+2026-12-29-tenkasi-iron-age R3,2026-12-29-tenkasi-iron-age,R3,2026-12-30 15:32,Re-render (tenkasi-iron-age),Upload Shorts,91,1.52
