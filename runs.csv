@@ -25,4 +25,5 @@ run_id,job,run,started,run_label,kind,video_min,render_s,render_fps,machine_min,
 2026-12-29-kanu-pidi R1,2026-12-29-kanu-pidi,R1,2026-12-28 18:46,Standalone Short (Kanu Pidi),Full run,0.6,,,2.2,2.2 min; Short set for 15 Jan
 2026-12-29-thai-pongal R1,2026-12-29-thai-pongal,R1,2026-12-28 18:48,Standalone Short (Thai Pongal),Full run,0.5,,,1.8,1.8 min; Short set for 14 Jan
 2026-12-28-yercaud-origin R1,2026-12-28-yercaud-origin,R1,2026-12-29 13:35,First full run (Yercaud),Full run,14.3,1030,39.0,39.0,35.4 min; 2 voice parts retaken and redrawn; ready for review
-2026-12-29-tenkasi-iron-age R1,2026-12-29-tenkasi-iron-age,R1,2026-12-30 13:35,Full run (tenkasi-iron-age),Full run,16.6,1009,29.7,29.1,In progress
+2026-12-29-tenkasi-iron-age R1,2026-12-29-tenkasi-iron-age,R1,2026-12-30 13:35,Full run (tenkasi-iron-age),Full run,16.6,1009,29.7,29.1,Followed by another run
+2026-12-29-tenkasi-iron-age R2,2026-12-29-tenkasi-iron-age,R2,2026-12-30 14:58,Re-render (tenkasi-iron-age),Re-render,16.6,882,34.0,17.6,In progress
