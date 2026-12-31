@@ -187,3 +187,8 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,Full run (topslip-hugo-wood),Cut 3 Shorts,156,2.6
 2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,Full run (topslip-hugo-wood),Technical check,249,4.15
 2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,Full run (topslip-hugo-wood),Audio check,708,11.8
+2026-12-31-nandanam-name R1,2026-12-31-nandanam-name,R1,2026-12-31 14:49,Full run (nandanam-name),Voice (Gemini),20,0.33
+2026-12-31-nandanam-name R1,2026-12-31-nandanam-name,R1,2026-12-31 14:49,Full run (nandanam-name),Word alignment,9,0.15
+2026-12-31-nandanam-name R1,2026-12-31-nandanam-name,R1,2026-12-31 14:49,Full run (nandanam-name),Audio check,22,0.37
+2026-12-31-nandanam-name R1,2026-12-31-nandanam-name,R1,2026-12-31 14:49,Full run (nandanam-name),Music & mix,1,0.02
+2026-12-31-nandanam-name R1,2026-12-31-nandanam-name,R1,2026-12-31 14:49,Full run (nandanam-name),Technical check,9,0.15
