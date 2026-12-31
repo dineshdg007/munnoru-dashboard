@@ -200,3 +200,5 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-30-topslip-hugo-wood R2,2026-12-30-topslip-hugo-wood,R2,2026-12-31 15:11,Re-render (topslip-hugo-wood),Render video,81,1.35
 2026-12-30-topslip-hugo-wood R2,2026-12-30-topslip-hugo-wood,R2,2026-12-31 15:11,Re-render (topslip-hugo-wood),Cut 3 Shorts,46,0.77
 2026-12-30-topslip-hugo-wood R2,2026-12-30-topslip-hugo-wood,R2,2026-12-31 15:11,Re-render (topslip-hugo-wood),Technical check,146,2.43
+2026-12-30-topslip-hugo-wood R2,2026-12-30-topslip-hugo-wood,R2,2026-12-31 15:11,Re-render (topslip-hugo-wood),Upload video,204,3.4
+2026-12-30-topslip-hugo-wood R2,2026-12-30-topslip-hugo-wood,R2,2026-12-31 15:11,Re-render (topslip-hugo-wood),Upload Shorts,82,1.37
