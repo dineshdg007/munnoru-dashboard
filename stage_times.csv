@@ -192,3 +192,8 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-31-nandanam-name R1,2026-12-31-nandanam-name,R1,2026-12-31 14:49,Full run (nandanam-name),Audio check,22,0.37
 2026-12-31-nandanam-name R1,2026-12-31-nandanam-name,R1,2026-12-31 14:49,Full run (nandanam-name),Music & mix,1,0.02
 2026-12-31-nandanam-name R1,2026-12-31-nandanam-name,R1,2026-12-31 14:49,Full run (nandanam-name),Technical check,9,0.15
+2026-12-31-tnagar-name R1,2026-12-31-tnagar-name,R1,2026-12-31 14:50,Full run (tnagar-name),Voice (Gemini),20,0.33
+2026-12-31-tnagar-name R1,2026-12-31-tnagar-name,R1,2026-12-31 14:50,Full run (tnagar-name),Word alignment,10,0.17
+2026-12-31-tnagar-name R1,2026-12-31-tnagar-name,R1,2026-12-31 14:50,Full run (tnagar-name),Audio check,31,0.52
+2026-12-31-tnagar-name R1,2026-12-31-tnagar-name,R1,2026-12-31 14:50,Full run (tnagar-name),Music & mix,1,0.02
+2026-12-31-tnagar-name R1,2026-12-31-tnagar-name,R1,2026-12-31 14:50,Full run (tnagar-name),Technical check,9,0.15
