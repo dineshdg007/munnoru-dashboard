@@ -175,30 +175,33 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-29-tenkasi-iron-age R3,2026-12-29-tenkasi-iron-age,R3,2026-12-30 15:32,Final redraw (Tenkasi iron age),Technical check,216,3.6
 2026-12-29-tenkasi-iron-age R3,2026-12-29-tenkasi-iron-age,R3,2026-12-30 15:32,Final redraw (Tenkasi iron age),Upload video,162,2.7
 2026-12-29-tenkasi-iron-age R3,2026-12-29-tenkasi-iron-age,R3,2026-12-30 15:32,Final redraw (Tenkasi iron age),Upload Shorts,91,1.52
-2026-12-31-chromepet-name R1,2026-12-31-chromepet-name,R1,2026-12-31 13:31,Full run (chromepet-name),Voice (Gemini),22,0.37
-2026-12-31-chromepet-name R1,2026-12-31-chromepet-name,R1,2026-12-31 13:31,Full run (chromepet-name),Word alignment,12,0.2
-2026-12-31-chromepet-name R1,2026-12-31-chromepet-name,R1,2026-12-31 13:31,Full run (chromepet-name),Audio check,17,0.28
-2026-12-31-chromepet-name R1,2026-12-31-chromepet-name,R1,2026-12-31 13:31,Full run (chromepet-name),Music & mix,1,0.02
-2026-12-31-chromepet-name R1,2026-12-31-chromepet-name,R1,2026-12-31 13:31,Full run (chromepet-name),Technical check,8,0.13
-2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,Full run (topslip-hugo-wood),Voice (Gemini),45,0.75
-2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,Full run (topslip-hugo-wood),Word alignment,51,0.85
-2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,Full run (topslip-hugo-wood),Music & mix,26,0.43
-2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,Full run (topslip-hugo-wood),Render video,888,14.8
-2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,Full run (topslip-hugo-wood),Cut 3 Shorts,156,2.6
-2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,Full run (topslip-hugo-wood),Technical check,249,4.15
-2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,Full run (topslip-hugo-wood),Audio check,708,11.8
-2026-12-31-nandanam-name R1,2026-12-31-nandanam-name,R1,2026-12-31 14:49,Full run (nandanam-name),Voice (Gemini),20,0.33
-2026-12-31-nandanam-name R1,2026-12-31-nandanam-name,R1,2026-12-31 14:49,Full run (nandanam-name),Word alignment,9,0.15
-2026-12-31-nandanam-name R1,2026-12-31-nandanam-name,R1,2026-12-31 14:49,Full run (nandanam-name),Audio check,22,0.37
-2026-12-31-nandanam-name R1,2026-12-31-nandanam-name,R1,2026-12-31 14:49,Full run (nandanam-name),Music & mix,1,0.02
-2026-12-31-nandanam-name R1,2026-12-31-nandanam-name,R1,2026-12-31 14:49,Full run (nandanam-name),Technical check,9,0.15
-2026-12-31-tnagar-name R1,2026-12-31-tnagar-name,R1,2026-12-31 14:50,Full run (tnagar-name),Voice (Gemini),20,0.33
-2026-12-31-tnagar-name R1,2026-12-31-tnagar-name,R1,2026-12-31 14:50,Full run (tnagar-name),Word alignment,10,0.17
-2026-12-31-tnagar-name R1,2026-12-31-tnagar-name,R1,2026-12-31 14:50,Full run (tnagar-name),Audio check,31,0.52
-2026-12-31-tnagar-name R1,2026-12-31-tnagar-name,R1,2026-12-31 14:50,Full run (tnagar-name),Music & mix,1,0.02
-2026-12-31-tnagar-name R1,2026-12-31-tnagar-name,R1,2026-12-31 14:50,Full run (tnagar-name),Technical check,9,0.15
-2026-12-30-topslip-hugo-wood R2,2026-12-30-topslip-hugo-wood,R2,2026-12-31 15:11,Re-render (topslip-hugo-wood),Render video,81,1.35
-2026-12-30-topslip-hugo-wood R2,2026-12-30-topslip-hugo-wood,R2,2026-12-31 15:11,Re-render (topslip-hugo-wood),Cut 3 Shorts,46,0.77
-2026-12-30-topslip-hugo-wood R2,2026-12-30-topslip-hugo-wood,R2,2026-12-31 15:11,Re-render (topslip-hugo-wood),Technical check,146,2.43
-2026-12-30-topslip-hugo-wood R2,2026-12-30-topslip-hugo-wood,R2,2026-12-31 15:11,Re-render (topslip-hugo-wood),Upload video,204,3.4
-2026-12-30-topslip-hugo-wood R2,2026-12-30-topslip-hugo-wood,R2,2026-12-31 15:11,Re-render (topslip-hugo-wood),Upload Shorts,82,1.37
+2026-12-31-chromepet-name R1,2026-12-31-chromepet-name,R1,2026-12-31 13:31,Short (chromepet),Voice (Gemini),22,0.37
+2026-12-31-chromepet-name R1,2026-12-31-chromepet-name,R1,2026-12-31 13:31,Short (chromepet),Word alignment,12,0.2
+2026-12-31-chromepet-name R1,2026-12-31-chromepet-name,R1,2026-12-31 13:31,Short (chromepet),Audio check,17,0.28
+2026-12-31-chromepet-name R1,2026-12-31-chromepet-name,R1,2026-12-31 13:31,Short (chromepet),Music & mix,1,0.02
+2026-12-31-chromepet-name R1,2026-12-31-chromepet-name,R1,2026-12-31 13:31,Short (chromepet),Technical check,8,0.13
+2026-12-31-chromepet-name R1,2026-12-31-chromepet-name,R1,2026-12-31 13:31,Short (chromepet),Upload Shorts,69,1.15
+2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,First full run (Topslip),Voice (Gemini),45,0.75
+2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,First full run (Topslip),Word alignment,51,0.85
+2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,First full run (Topslip),Music & mix,26,0.43
+2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,First full run (Topslip),Render video,888,14.8
+2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,First full run (Topslip),Cut 3 Shorts,156,2.6
+2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,First full run (Topslip),Technical check,249,4.15
+2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,First full run (Topslip),Audio check,708,11.8
+2026-12-31-nandanam-name R1,2026-12-31-nandanam-name,R1,2026-12-31 14:49,Short (nandanam),Voice (Gemini),20,0.33
+2026-12-31-nandanam-name R1,2026-12-31-nandanam-name,R1,2026-12-31 14:49,Short (nandanam),Word alignment,9,0.15
+2026-12-31-nandanam-name R1,2026-12-31-nandanam-name,R1,2026-12-31 14:49,Short (nandanam),Audio check,22,0.37
+2026-12-31-nandanam-name R1,2026-12-31-nandanam-name,R1,2026-12-31 14:49,Short (nandanam),Music & mix,1,0.02
+2026-12-31-nandanam-name R1,2026-12-31-nandanam-name,R1,2026-12-31 14:49,Short (nandanam),Technical check,9,0.15
+2026-12-31-nandanam-name R1,2026-12-31-nandanam-name,R1,2026-12-31 14:49,Short (nandanam),Upload Shorts,55,0.92
+2026-12-31-tnagar-name R1,2026-12-31-tnagar-name,R1,2026-12-31 14:50,Short (tnagar),Voice (Gemini),20,0.33
+2026-12-31-tnagar-name R1,2026-12-31-tnagar-name,R1,2026-12-31 14:50,Short (tnagar),Word alignment,10,0.17
+2026-12-31-tnagar-name R1,2026-12-31-tnagar-name,R1,2026-12-31 14:50,Short (tnagar),Audio check,31,0.52
+2026-12-31-tnagar-name R1,2026-12-31-tnagar-name,R1,2026-12-31 14:50,Short (tnagar),Music & mix,1,0.02
+2026-12-31-tnagar-name R1,2026-12-31-tnagar-name,R1,2026-12-31 14:50,Short (tnagar),Technical check,9,0.15
+2026-12-31-tnagar-name R1,2026-12-31-tnagar-name,R1,2026-12-31 14:50,Short (tnagar),Upload Shorts,87,1.45
+2026-12-30-topslip-hugo-wood R2,2026-12-30-topslip-hugo-wood,R2,2026-12-31 15:11,Label fix (Topslip),Render video,81,1.35
+2026-12-30-topslip-hugo-wood R2,2026-12-30-topslip-hugo-wood,R2,2026-12-31 15:11,Label fix (Topslip),Cut 3 Shorts,46,0.77
+2026-12-30-topslip-hugo-wood R2,2026-12-30-topslip-hugo-wood,R2,2026-12-31 15:11,Label fix (Topslip),Technical check,146,2.43
+2026-12-30-topslip-hugo-wood R2,2026-12-30-topslip-hugo-wood,R2,2026-12-31 15:11,Label fix (Topslip),Upload video,204,3.4
+2026-12-30-topslip-hugo-wood R2,2026-12-30-topslip-hugo-wood,R2,2026-12-31 15:11,Label fix (Topslip),Upload Shorts,82,1.37

@@ -28,8 +28,8 @@ run_id,job,run,started,run_label,kind,video_min,render_s,render_fps,machine_min,
 2026-12-29-tenkasi-iron-age R1,2026-12-29-tenkasi-iron-age,R1,2026-12-30 13:35,First full run (Tenkasi iron age),Full run,16.6,1009,29.7,29.1,"29.1 min; no voice quota to retake part 7, first take kept"
 2026-12-29-tenkasi-iron-age R2,2026-12-29-tenkasi-iron-age,R2,2026-12-30 14:58,Second render (Tenkasi iron age),Re-render,16.6,882,34.0,17.6,17.6 min; followed by one more small redraw
 2026-12-29-tenkasi-iron-age R3,2026-12-29-tenkasi-iron-age,R3,2026-12-30 15:32,Final redraw (Tenkasi iron age),Re-render,16.6,142,15.4,10.2,10.2 min; uploaded and scheduled for 1 Jan with 3 Shorts
-2026-12-31-chromepet-name R1,2026-12-31-chromepet-name,R1,2026-12-31 13:31,Full run (chromepet-name),Full run,0.9,,,1.0,In progress
-2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,Full run (topslip-hugo-wood),Full run,14.5,888,55.9,31.7,Followed by another run
-2026-12-31-nandanam-name R1,2026-12-31-nandanam-name,R1,2026-12-31 14:49,Full run (nandanam-name),Full run,1.0,,,1.0,In progress
-2026-12-31-tnagar-name R1,2026-12-31-tnagar-name,R1,2026-12-31 14:50,Full run (tnagar-name),Full run,1.1,,,1.1,In progress
-2026-12-30-topslip-hugo-wood R2,2026-12-30-topslip-hugo-wood,R2,2026-12-31 15:11,Re-render (topslip-hugo-wood),Re-render,14.5,81,35.8,8.6,Published
+2026-12-31-chromepet-name R1,2026-12-31-chromepet-name,R1,2026-12-31 13:31,Short (chromepet),Full run,0.9,,,2.1,Clean first run; scheduled for 31 Dec evening
+2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,First full run (Topslip),Full run,14.5,888,55.9,31.7,"31.7 min; 2 voice parts retaken, then clean"
+2026-12-31-nandanam-name R1,2026-12-31-nandanam-name,R1,2026-12-31 14:49,Short (nandanam),Full run,1.0,,,1.9,Clean first run; scheduled for 31 Dec evening
+2026-12-31-tnagar-name R1,2026-12-31-tnagar-name,R1,2026-12-31 14:50,Short (tnagar),Full run,1.1,,,2.6,Clean first run; scheduled for 31 Dec evening
+2026-12-30-topslip-hugo-wood R2,2026-12-30-topslip-hugo-wood,R2,2026-12-31 15:11,Label fix (Topslip),Re-render,14.5,81,35.8,8.6,"8.6 min; uploaded, scheduled for 4 Jan with 3 Shorts"
