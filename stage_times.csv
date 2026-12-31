@@ -160,18 +160,29 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-28-yercaud-origin R1,2026-12-28-yercaud-origin,R1,2026-12-29 13:35,First full run (Yercaud),Audio check,631,10.52
 2026-12-28-yercaud-origin R1,2026-12-28-yercaud-origin,R1,2026-12-29 13:35,First full run (Yercaud),Upload video,144,2.4
 2026-12-28-yercaud-origin R1,2026-12-28-yercaud-origin,R1,2026-12-29 13:35,First full run (Yercaud),Upload Shorts,72,1.2
-2026-12-29-tenkasi-iron-age R1,2026-12-29-tenkasi-iron-age,R1,2026-12-30 13:35,Full run (tenkasi-iron-age),Voice (Gemini),178,2.97
-2026-12-29-tenkasi-iron-age R1,2026-12-29-tenkasi-iron-age,R1,2026-12-30 13:35,Full run (tenkasi-iron-age),Word alignment,49,0.82
-2026-12-29-tenkasi-iron-age R1,2026-12-29-tenkasi-iron-age,R1,2026-12-30 13:35,Full run (tenkasi-iron-age),Music & mix,33,0.55
-2026-12-29-tenkasi-iron-age R1,2026-12-29-tenkasi-iron-age,R1,2026-12-30 13:35,Full run (tenkasi-iron-age),Render video,1009,16.82
-2026-12-29-tenkasi-iron-age R1,2026-12-29-tenkasi-iron-age,R1,2026-12-30 13:35,Full run (tenkasi-iron-age),Audio check,0,0.0
-2026-12-29-tenkasi-iron-age R1,2026-12-29-tenkasi-iron-age,R1,2026-12-30 13:35,Full run (tenkasi-iron-age),Cut 3 Shorts,319,5.32
-2026-12-29-tenkasi-iron-age R1,2026-12-29-tenkasi-iron-age,R1,2026-12-30 13:35,Full run (tenkasi-iron-age),Technical check,343,5.72
-2026-12-29-tenkasi-iron-age R2,2026-12-29-tenkasi-iron-age,R2,2026-12-30 14:58,Re-render (tenkasi-iron-age),Render video,882,14.7
-2026-12-29-tenkasi-iron-age R2,2026-12-29-tenkasi-iron-age,R2,2026-12-30 14:58,Re-render (tenkasi-iron-age),Cut 3 Shorts,141,2.35
-2026-12-29-tenkasi-iron-age R2,2026-12-29-tenkasi-iron-age,R2,2026-12-30 14:58,Re-render (tenkasi-iron-age),Technical check,176,2.93
-2026-12-29-tenkasi-iron-age R3,2026-12-29-tenkasi-iron-age,R3,2026-12-30 15:32,Re-render (tenkasi-iron-age),Render video,142,2.37
-2026-12-29-tenkasi-iron-age R3,2026-12-29-tenkasi-iron-age,R3,2026-12-30 15:32,Re-render (tenkasi-iron-age),Cut 3 Shorts,181,3.02
-2026-12-29-tenkasi-iron-age R3,2026-12-29-tenkasi-iron-age,R3,2026-12-30 15:32,Re-render (tenkasi-iron-age),Technical check,216,3.6
-2026-12-29-tenkasi-iron-age R3,2026-12-29-tenkasi-iron-age,R3,2026-12-30 15:32,Re-render (tenkasi-iron-age),Upload video,162,2.7
-2026-12-29-tenkasi-iron-age R3,2026-12-29-tenkasi-iron-age,R3,2026-12-30 15:32,Re-render (tenkasi-iron-age),Upload Shorts,91,1.52
+2026-12-29-tenkasi-iron-age R1,2026-12-29-tenkasi-iron-age,R1,2026-12-30 13:35,First full run (Tenkasi iron age),Voice (Gemini),178,2.97
+2026-12-29-tenkasi-iron-age R1,2026-12-29-tenkasi-iron-age,R1,2026-12-30 13:35,First full run (Tenkasi iron age),Word alignment,49,0.82
+2026-12-29-tenkasi-iron-age R1,2026-12-29-tenkasi-iron-age,R1,2026-12-30 13:35,First full run (Tenkasi iron age),Music & mix,33,0.55
+2026-12-29-tenkasi-iron-age R1,2026-12-29-tenkasi-iron-age,R1,2026-12-30 13:35,First full run (Tenkasi iron age),Render video,1009,16.82
+2026-12-29-tenkasi-iron-age R1,2026-12-29-tenkasi-iron-age,R1,2026-12-30 13:35,First full run (Tenkasi iron age),Audio check,0,0.0
+2026-12-29-tenkasi-iron-age R1,2026-12-29-tenkasi-iron-age,R1,2026-12-30 13:35,First full run (Tenkasi iron age),Cut 3 Shorts,319,5.32
+2026-12-29-tenkasi-iron-age R1,2026-12-29-tenkasi-iron-age,R1,2026-12-30 13:35,First full run (Tenkasi iron age),Technical check,343,5.72
+2026-12-29-tenkasi-iron-age R2,2026-12-29-tenkasi-iron-age,R2,2026-12-30 14:58,Second render (Tenkasi iron age),Render video,882,14.7
+2026-12-29-tenkasi-iron-age R2,2026-12-29-tenkasi-iron-age,R2,2026-12-30 14:58,Second render (Tenkasi iron age),Cut 3 Shorts,141,2.35
+2026-12-29-tenkasi-iron-age R2,2026-12-29-tenkasi-iron-age,R2,2026-12-30 14:58,Second render (Tenkasi iron age),Technical check,176,2.93
+2026-12-29-tenkasi-iron-age R3,2026-12-29-tenkasi-iron-age,R3,2026-12-30 15:32,Final redraw (Tenkasi iron age),Render video,142,2.37
+2026-12-29-tenkasi-iron-age R3,2026-12-29-tenkasi-iron-age,R3,2026-12-30 15:32,Final redraw (Tenkasi iron age),Cut 3 Shorts,181,3.02
+2026-12-29-tenkasi-iron-age R3,2026-12-29-tenkasi-iron-age,R3,2026-12-30 15:32,Final redraw (Tenkasi iron age),Technical check,216,3.6
+2026-12-29-tenkasi-iron-age R3,2026-12-29-tenkasi-iron-age,R3,2026-12-30 15:32,Final redraw (Tenkasi iron age),Upload video,162,2.7
+2026-12-29-tenkasi-iron-age R3,2026-12-29-tenkasi-iron-age,R3,2026-12-30 15:32,Final redraw (Tenkasi iron age),Upload Shorts,91,1.52
+2026-12-31-chromepet-name R1,2026-12-31-chromepet-name,R1,2026-12-31 13:31,Full run (chromepet-name),Voice (Gemini),22,0.37
+2026-12-31-chromepet-name R1,2026-12-31-chromepet-name,R1,2026-12-31 13:31,Full run (chromepet-name),Word alignment,12,0.2
+2026-12-31-chromepet-name R1,2026-12-31-chromepet-name,R1,2026-12-31 13:31,Full run (chromepet-name),Audio check,17,0.28
+2026-12-31-chromepet-name R1,2026-12-31-chromepet-name,R1,2026-12-31 13:31,Full run (chromepet-name),Music & mix,1,0.02
+2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,Full run (topslip-hugo-wood),Voice (Gemini),45,0.75
+2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,Full run (topslip-hugo-wood),Word alignment,51,0.85
+2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,Full run (topslip-hugo-wood),Music & mix,26,0.43
+2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,Full run (topslip-hugo-wood),Render video,888,14.8
+2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,Full run (topslip-hugo-wood),Cut 3 Shorts,156,2.6
+2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,Full run (topslip-hugo-wood),Technical check,249,4.15
+2026-12-30-topslip-hugo-wood R1,2026-12-30-topslip-hugo-wood,R1,2026-12-31 14:16,Full run (topslip-hugo-wood),Audio check,708,11.8
