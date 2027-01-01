@@ -212,3 +212,8 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-30-topslip-hugo-wood R2,2026-12-30-topslip-hugo-wood,R2,2026-12-31 15:11,Label fix (Topslip),Technical check,146,2.43
 2026-12-30-topslip-hugo-wood R2,2026-12-30-topslip-hugo-wood,R2,2026-12-31 15:11,Label fix (Topslip),Upload video,204,3.4
 2026-12-30-topslip-hugo-wood R2,2026-12-30-topslip-hugo-wood,R2,2026-12-31 15:11,Label fix (Topslip),Upload Shorts,82,1.37
+2027-01-01-bull-taming-sangam R1,2027-01-01-bull-taming-sangam,R1,2027-01-01 13:53,Full run (bull-taming-sangam),Voice (Gemini),20,0.33
+2027-01-01-bull-taming-sangam R1,2027-01-01-bull-taming-sangam,R1,2027-01-01 13:53,Full run (bull-taming-sangam),Word alignment,9,0.15
+2027-01-01-bull-taming-sangam R1,2027-01-01-bull-taming-sangam,R1,2027-01-01 13:53,Full run (bull-taming-sangam),Audio check,17,0.28
+2027-01-01-bull-taming-sangam R1,2027-01-01-bull-taming-sangam,R1,2027-01-01 13:53,Full run (bull-taming-sangam),Music & mix,1,0.02
+2027-01-01-bull-taming-sangam R1,2027-01-01-bull-taming-sangam,R1,2027-01-01 13:53,Full run (bull-taming-sangam),Technical check,10,0.17
