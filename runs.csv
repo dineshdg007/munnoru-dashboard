@@ -35,6 +35,7 @@ run_id,job,run,started,run_label,kind,video_min,render_s,render_fps,machine_min,
 2026-12-31-tnagar-name R1,2026-12-31-tnagar-name,R1,2026-12-31 14:50,Short (tnagar),Full run,1.1,,,2.6,Clean first run; scheduled for 31 Dec evening
 2026-12-30-topslip-hugo-wood R2,2026-12-30-topslip-hugo-wood,R2,2026-12-31 15:11,Label fix (Topslip),Re-render,14.5,81,35.8,8.6,"8.6 min; uploaded, scheduled for 4 Jan with 3 Shorts"
 2027-01-01-bull-taming-sangam R1,2027-01-01-bull-taming-sangam,R1,2027-01-01 13:53,Full run (bull-taming-sangam),Full run,1.1,,,0.9,Ready to watch
-2027-01-01-madras-pagoda-coin R1,2027-01-01-madras-pagoda-coin,R1,2027-01-01 13:54,Full run (madras-pagoda-coin),Full run,1.0,,,1.1,Ready to watch
-2027-01-01-quanzhou-tamil-temple R1,2027-01-01-quanzhou-tamil-temple,R1,2027-01-01 13:56,Full run (quanzhou-tamil-temple),Full run,0.9,,,1.0,Ready to watch
+2027-01-01-madras-pagoda-coin R1,2027-01-01-madras-pagoda-coin,R1,2027-01-01 13:54,Full run (madras-pagoda-coin),Full run,1.0,,,1.1,In progress
+2027-01-01-quanzhou-tamil-temple R1,2027-01-01-quanzhou-tamil-temple,R1,2027-01-01 13:56,Full run (quanzhou-tamil-temple),Full run,0.9,,,1.0,In progress
 2027-01-01-tamil-words-in-english R1,2027-01-01-tamil-words-in-english,R1,2027-01-01 13:58,Full run (tamil-words-in-english),Full run,0.7,,,0.7,In progress
+2027-01-01-velu-kattabomman R1,2027-01-01-velu-kattabomman,R1,2027-01-01 13:59,Full run (velu-kattabomman),Full run,0.9,,,1.0,In progress

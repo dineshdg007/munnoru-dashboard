@@ -232,3 +232,8 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2027-01-01-tamil-words-in-english R1,2027-01-01-tamil-words-in-english,R1,2027-01-01 13:58,Full run (tamil-words-in-english),Audio check,15,0.25
 2027-01-01-tamil-words-in-english R1,2027-01-01-tamil-words-in-english,R1,2027-01-01 13:58,Full run (tamil-words-in-english),Music & mix,0,0.0
 2027-01-01-tamil-words-in-english R1,2027-01-01-tamil-words-in-english,R1,2027-01-01 13:58,Full run (tamil-words-in-english),Technical check,6,0.1
+2027-01-01-velu-kattabomman R1,2027-01-01-velu-kattabomman,R1,2027-01-01 13:59,Full run (velu-kattabomman),Voice (Gemini),18,0.3
+2027-01-01-velu-kattabomman R1,2027-01-01-velu-kattabomman,R1,2027-01-01 13:59,Full run (velu-kattabomman),Word alignment,9,0.15
+2027-01-01-velu-kattabomman R1,2027-01-01-velu-kattabomman,R1,2027-01-01 13:59,Full run (velu-kattabomman),Audio check,25,0.42
+2027-01-01-velu-kattabomman R1,2027-01-01-velu-kattabomman,R1,2027-01-01 13:59,Full run (velu-kattabomman),Music & mix,0,0.0
+2027-01-01-velu-kattabomman R1,2027-01-01-velu-kattabomman,R1,2027-01-01 13:59,Full run (velu-kattabomman),Technical check,8,0.13
