@@ -227,3 +227,8 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2027-01-01-quanzhou-tamil-temple R1,2027-01-01-quanzhou-tamil-temple,R1,2027-01-01 13:56,Full run (quanzhou-tamil-temple),Audio check,21,0.35
 2027-01-01-quanzhou-tamil-temple R1,2027-01-01-quanzhou-tamil-temple,R1,2027-01-01 13:56,Full run (quanzhou-tamil-temple),Music & mix,1,0.02
 2027-01-01-quanzhou-tamil-temple R1,2027-01-01-quanzhou-tamil-temple,R1,2027-01-01 13:56,Full run (quanzhou-tamil-temple),Technical check,9,0.15
+2027-01-01-tamil-words-in-english R1,2027-01-01-tamil-words-in-english,R1,2027-01-01 13:58,Full run (tamil-words-in-english),Voice (Gemini),14,0.23
+2027-01-01-tamil-words-in-english R1,2027-01-01-tamil-words-in-english,R1,2027-01-01 13:58,Full run (tamil-words-in-english),Word alignment,8,0.13
+2027-01-01-tamil-words-in-english R1,2027-01-01-tamil-words-in-english,R1,2027-01-01 13:58,Full run (tamil-words-in-english),Audio check,15,0.25
+2027-01-01-tamil-words-in-english R1,2027-01-01-tamil-words-in-english,R1,2027-01-01 13:58,Full run (tamil-words-in-english),Music & mix,0,0.0
+2027-01-01-tamil-words-in-english R1,2027-01-01-tamil-words-in-english,R1,2027-01-01 13:58,Full run (tamil-words-in-english),Technical check,6,0.1
