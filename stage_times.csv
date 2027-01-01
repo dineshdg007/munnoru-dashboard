@@ -167,6 +167,13 @@ run_id,job,run,started,run_label,stage,seconds,minutes
 2026-12-29-tenkasi-iron-age R1,2026-12-29-tenkasi-iron-age,R1,2026-12-30 13:35,First full run (Tenkasi iron age),Audio check,0,0.0
 2026-12-29-tenkasi-iron-age R1,2026-12-29-tenkasi-iron-age,R1,2026-12-30 13:35,First full run (Tenkasi iron age),Cut 3 Shorts,319,5.32
 2026-12-29-tenkasi-iron-age R1,2026-12-29-tenkasi-iron-age,R1,2026-12-30 13:35,First full run (Tenkasi iron age),Technical check,343,5.72
+2026-12-29-ellis-valluvar R1,2026-12-29-ellis-valluvar,R1,2026-12-30 13:35,Full run (ellis-valluvar),Voice (Gemini),49,0.82
+2026-12-29-ellis-valluvar R1,2026-12-29-ellis-valluvar,R1,2026-12-30 13:35,Full run (ellis-valluvar),Word alignment,47,0.78
+2026-12-29-ellis-valluvar R1,2026-12-29-ellis-valluvar,R1,2026-12-30 13:35,Full run (ellis-valluvar),Music & mix,23,0.38
+2026-12-29-ellis-valluvar R1,2026-12-29-ellis-valluvar,R1,2026-12-30 13:35,Full run (ellis-valluvar),Render video,444,7.4
+2026-12-29-ellis-valluvar R1,2026-12-29-ellis-valluvar,R1,2026-12-30 13:35,Full run (ellis-valluvar),Audio check,0,0.0
+2026-12-29-ellis-valluvar R1,2026-12-29-ellis-valluvar,R1,2026-12-30 13:35,Full run (ellis-valluvar),Cut 3 Shorts,155,2.58
+2026-12-29-ellis-valluvar R1,2026-12-29-ellis-valluvar,R1,2026-12-30 13:35,Full run (ellis-valluvar),Technical check,310,5.17
 2026-12-29-tenkasi-iron-age R2,2026-12-29-tenkasi-iron-age,R2,2026-12-30 14:58,Second render (Tenkasi iron age),Render video,882,14.7
 2026-12-29-tenkasi-iron-age R2,2026-12-29-tenkasi-iron-age,R2,2026-12-30 14:58,Second render (Tenkasi iron age),Cut 3 Shorts,141,2.35
 2026-12-29-tenkasi-iron-age R2,2026-12-29-tenkasi-iron-age,R2,2026-12-30 14:58,Second render (Tenkasi iron age),Technical check,176,2.93
